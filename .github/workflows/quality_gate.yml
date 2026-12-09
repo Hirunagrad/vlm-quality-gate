@@ -4,6 +4,23 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
+  # Manual runs from the Actions tab, to show how the gate reacts to each situation
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: "Situation to test"
+        type: choice
+        default: normal
+        options:
+          - normal                # clean golden set, detector self-test: should pass
+          - new_xray_batch        # new images are chest X-rays: Stage 1 should block
+          - broken_preprocessing  # faulty code blurs images before BLIP: Stage 2 should block
+
+env:
+  GATE_SCENARIO: ${{ inputs.scenario || 'normal' }}
 
 jobs:
   quality-evaluation:
@@ -53,9 +70,23 @@ jobs:
       - name: Execute Quality Gate (Bouncer -> Brain)
         run: |
           cd backend
-          
-          echo "--- 1. Running Drift Detector ---"
+          echo "Scenario: $GATE_SCENARIO"
+
+          echo "--- 1. Running Drift Detector (data check) ---"
           python drift_detector.py
-          
-          echo "--- 2. Running Evaluation Engine ---"
+
+          echo "--- 2. Running Evaluation Engine (model check) ---"
           python eval_engine.py
+
+      - name: Show stored results
+        if: always()
+        run: |
+          PGPASSWORD=1234 psql -h localhost -p 5433 -U root -d vlm_metrics -c "SELECT * FROM evaluations;"
+
+      - name: Upload gate output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-output-${{ env.GATE_SCENARIO }}
+          path: backend/gate_output/
+          if-no-files-found: ignore

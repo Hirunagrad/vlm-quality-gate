@@ -1,0 +1,7 @@
+condition,detector,flagged,runs,rate,ci_low,ci_high,median_p,median_seconds
+clean_vs_clean,CLIP + MMD (quality gate),1,30,0.033,0.006,0.167,0.565,0.015
+clean_vs_clean,CLIP + KS test,6,30,0.2,0.095,0.373,0.0009,0.461
+clean_vs_clean,Raw pixels + MMD,1,30,0.033,0.006,0.167,0.405,0.012
+clean_vs_xray,CLIP + MMD (quality gate),30,30,1.0,0.886,1.0,0.0,0.014
+clean_vs_xray,CLIP + KS test,30,30,1.0,0.886,1.0,0.0,0.4155
+clean_vs_xray,Raw pixels + MMD,30,30,1.0,0.886,1.0,0.0,0.012

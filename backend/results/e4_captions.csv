@@ -1,0 +1,661 @@
+image,condition,corruption,level,caption,rouge_l,hallucination_rate,objects_mentioned,hallucinated_objects,ground_truth_objects,seconds,human_caption_1
+000000480985.jpg,clean,clean,0,a motorcycle on display,0.6154,0.3846,motorcycle,,motorcycle;person,0.955,The shiny motorcycle has been put on display.
+000000516316.jpg,clean,clean,0,a group of zebras,0.2,0.8,zebra,,bird;zebra,0.819,An antilope is eating grass in between two zebra.
+000000143931.jpg,clean,clean,0,a blue bus with a star on the side,0.6667,0.3333,bus,,bus;person,0.955,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,clean,clean,0,a building with a bunch of flowers in front of it,0.375,0.625,,,potted plant;vase,1.05,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,clean,clean,0,a toy car,0.1667,0.8333,car,car,bird;cow;giraffe;person;potted plant,0.748,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,clean,clean,0,a cat sitting on top of a suitcase,0.5556,0.4444,cat;suitcase,,book;cat;orange;suitcase,0.989,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,clean,clean,0,a dog and a cat are laying on a couch,0.7619,0.2381,cat;couch;dog,,cat;couch;dog;orange,1.039,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,clean,clean,0,a woman sitting on a ledge with pigeons,0.5185,0.4815,bird;person,,bird;handbag;person,0.955,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,clean,clean,0,a bike parked on the sidewalk,0.5714,0.4286,bicycle,,bicycle;car;traffic light;truck,0.839,a blue bike parked on a side walk 
+000000562121.jpg,clean,clean,0,a zebra running in the grass,0.2353,0.7647,zebra,,zebra,0.874,Two zebras fighting in a cloud of dust
+000000403817.jpg,clean,clean,0,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,1.013,A cat sitting beside a laptop on a desk.
+000000104612.jpg,clean,clean,0,a black plate with food,0.4615,0.5385,,,broccoli,0.775,A plate is filled with broccoli and noodles.
+000000308394.jpg,clean,clean,0,a woman sitting on a train seat with a bag,0.6957,0.3043,person;train,,bench;handbag;person;train;umbrella,1.048,An older woman riding a train while sitting under it's window.
+000000336587.jpg,clean,clean,0,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.142,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,clean,clean,0,a man standing on a train platform with a bunch of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.141,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,clean,clean,0,a person on a surf board in the water,0.6667,0.3333,person,,person;surfboard,0.977,A surfer is riding a wave in light blue water.
+000000369370.jpg,clean,clean,0,a plate of food,0.3333,0.6667,,,dining table;orange;sandwich,0.737,A sandwich on a plate served with garnish.
+000000206027.jpg,clean,clean,0,a slice of pizza,0.5714,0.4286,pizza,,bottle;dining table;pizza,0.781,A slice of pizza that is on top of a napkin.
+000000438862.jpg,clean,clean,0,a group of men playing soccer,0.6667,0.3333,person,,bench;orange;person;sports ball,0.863,a group of adults playing soccer on a field
+000000109798.jpg,clean,clean,0,a white plate with dont,0.375,0.625,,,dining table;donut,0.905,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,clean,clean,0,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.945,People are walking and riding motorcycles on the street
+000000476258.jpg,clean,clean,0,a man in a yellow jacket,0.4,0.6,person,,person;skateboard,0.807,A person in a helmet is riding a skateboard.
+000000400573.jpg,clean,clean,0,a man eating a dough,0.6667,0.3333,person,,donut;person,0.797,A man biting into a doughnut with a sly look.
+000000228144.jpg,clean,clean,0,a mirror on the wall,0.3077,0.6923,,,chair;dining table,0.795,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,clean,clean,0,a baby sleeping on a bed with a blue curtain,0.4762,0.5238,bed;person,,bed;person,0.983,A picture of a young boy laying on top of a bed.
+000000349860.jpg,clean,clean,0,a man on a skateboard,0.5714,0.4286,person;skateboard,,bench;car;person;skateboard,0.831,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,clean,clean,0,a boy on a skateboard,0.7143,0.2857,person;skateboard,,bicycle;person;skateboard,0.813,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,clean,clean,0,a man holding a chocolate covered dough with a white cross on it,0.6154,0.3846,person,,cake;cup;donut;person,1.12,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,clean,clean,0,a polar bear standing on a rock,0.5333,0.4667,bear,,bear;bird,0.887,a polar bear following a big winged bird
+000000331352.jpg,clean,clean,0,a toilet with a tank and a tankless toilet,0.4706,0.5294,toilet,,sink;toilet,0.955,A small closed toilet in a cramped space.
+000000312421.jpg,clean,clean,0,a black suitcase,0.3333,0.6667,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.636,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,clean,clean,0,a messy bedroom with a bed and a chair,0.6667,0.3333,bed;chair,,bed;chair,0.932,A messy room with door and bed and chair.
+000000514508.jpg,clean,clean,0,a woman in a white robe,0.375,0.625,person,,person;tv,0.88,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,clean,clean,0,a woman swinging a tennis racket,0.5714,0.4286,person;tennis racket,,person;sports ball;tennis racket,0.939,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,clean,clean,0,a living room with a television and a chair,0.4444,0.5556,chair;tv,,book;chair;couch;tv,0.961,A fluffy white chair that faces away fro a television.
+000000270244.jpg,clean,clean,0,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.921,A zebra all by itself in the green forest.
+000000173383.jpg,clean,clean,0,a white cake with blue ribbon,0.3846,0.6154,cake,,cake;cup;dining table;knife,0.887,A two layer cake sitting on top of a table.
+000000142092.jpg,clean,clean,0,a pizza on a table,0.5714,0.4286,dining table;pizza,dining table,pizza,0.79,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,clean,clean,0,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.038,A black and white image with a colored british flag umbrella
+000000382088.jpg,clean,clean,0,a white horse,0.5,0.5,horse,,horse,0.676,A big and white horse in a dirt cage. 
+000000303818.jpg,clean,clean,0,a bus is driving down the street,0.4,0.6,bus,,backpack;bus;car;handbag;person,0.898,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,clean,clean,0,a person on a snowboard in the snow,0.5556,0.4444,person;snowboard,snowboard,person;skis,0.988,A person is trying to ski down a snowy slope.
+000000329323.jpg,clean,clean,0,a group of people,0.6667,0.3333,person,,person,0.757,A group of people who are standing together.
+000000087038.jpg,clean,clean,0,a skate park,0.4615,0.5385,,,bicycle;person;skateboard,0.7,A person on a skateboard and bike at a skate park.
+000000085329.jpg,clean,clean,0,a woman with red hair,0.4615,0.5385,person,,person;tie,0.763,An image of a very cute girl with face piercings.
+000000397133.jpg,clean,clean,0,a woman in a kitchen,0.6154,0.3846,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.75,A man is in a kitchen making pizzas.
+000000238866.jpg,clean,clean,0,a tray of dough doughs,0.3077,0.6923,,,donut,0.84,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,clean,clean,0,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,1.079,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,clean,clean,0,a bus is driving down a street in a city,0.5714,0.4286,bus,,bus;car;person,1.076,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,clean,clean,0,a pole with a sign,0.5882,0.4118,,,,0.8,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,blur1,blur,1,a motorcycle is on display in a show room,0.6667,0.3333,motorcycle,,motorcycle;person,0.982,The shiny motorcycle has been put on display.
+000000516316.jpg,blur1,blur,1,two zebras grazing in a field,0.5333,0.4667,zebra,,bird;zebra,0.886,An antilope is eating grass in between two zebra.
+000000143931.jpg,blur1,blur,1,a blue bus with a star on the side,0.6667,0.3333,bus,,bus;person,0.964,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,blur1,blur,1,a door in a building with graffiti on it,0.3529,0.6471,,,potted plant;vase,1.035,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,blur1,blur,1,a toy car with a gi and a gi,0.3333,0.6667,car,car,bird;cow;giraffe;person;potted plant,0.956,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,blur1,blur,1,a cat laying on top of a suitcase,0.6667,0.3333,cat;suitcase,,book;cat;orange;suitcase,0.898,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,blur1,blur,1,a dog and a cat are laying on a couch,0.7619,0.2381,cat;couch;dog,,cat;couch;dog;orange,0.982,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,blur1,blur,1,a woman sitting on the ground with pigeons,0.5263,0.4737,bird;person,,bird;handbag;person,0.894,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,blur1,blur,1,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.952,a blue bike parked on a side walk 
+000000562121.jpg,blur1,blur,1,a group of zebras running across a dirt field,0.381,0.619,zebra,,zebra,1.012,Two zebras fighting in a cloud of dust
+000000403817.jpg,blur1,blur,1,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,1.006,A cat sitting beside a laptop on a desk.
+000000104612.jpg,blur1,blur,1,a black plate topped with noodles and brocco,0.5,0.5,,,broccoli,0.955,A plate is filled with broccoli and noodles.
+000000308394.jpg,blur1,blur,1,a person sitting on a train with a pillow,0.5455,0.4545,person;train,,bench;handbag;person;train;umbrella,0.939,An older woman riding a train while sitting under it's window.
+000000336587.jpg,blur1,blur,1,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.043,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,blur1,blur,1,a man standing on a train platform with a bag of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.094,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,blur1,blur,1,a person riding a wave on a surfboard,0.5882,0.4118,person;surfboard,,person;surfboard,0.906,A surfer is riding a wave in light blue water.
+000000369370.jpg,blur1,blur,1,a plate of food with sandwiches and vegetables,0.5,0.5,sandwich,,dining table;orange;sandwich,0.966,A sandwich on a plate served with garnish.
+000000206027.jpg,blur1,blur,1,a pizza with a slice missing on a table,0.5263,0.4737,dining table;pizza,,bottle;dining table;pizza,0.966,A slice of pizza that is on top of a napkin.
+000000438862.jpg,blur1,blur,1,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.993,a group of adults playing soccer on a field
+000000109798.jpg,blur1,blur,1,three donuts sitting on a plate with a bottle of wine in the background,0.3478,0.6522,bottle;donut,bottle,dining table;donut,1.263,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,blur1,blur,1,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.972,People are walking and riding motorcycles on the street
+000000476258.jpg,blur1,blur,1,a man in a yellow jacket riding a skateboard,0.6667,0.3333,person;skateboard,,person;skateboard,1.011,A person in a helmet is riding a skateboard.
+000000400573.jpg,blur1,blur,1,a man eating a donut,0.8333,0.1667,donut;person,,donut;person,0.869,A man biting into a doughnut with a sly look.
+000000228144.jpg,blur1,blur,1,a black and white photo of a room with chairs,0.4444,0.5556,chair,,chair;dining table,1.034,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,blur1,blur,1,a baby laying on a bed with a blue curtain,0.4762,0.5238,bed;person,,bed;person,1.063,A picture of a young boy laying on top of a bed.
+000000349860.jpg,blur1,blur,1,a skateboarder is doing a trick on a ramp,0.5263,0.4737,person,,bench;car;person;skateboard,1.061,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,blur1,blur,1,a young boy is doing a trick on his skateboard,0.6316,0.3684,person;skateboard,,bicycle;person;skateboard,1.033,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,blur1,blur,1,a man holding a chocolate covered dough with a cross on it,0.64,0.36,person,,cake;cup;donut;person,1.103,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,blur1,blur,1,a polar bear is standing on a rock,0.5,0.5,bear,,bear;bird,0.948,a polar bear following a big winged bird
+000000331352.jpg,blur1,blur,1,a toilet with a seat and a tank,0.5,0.5,toilet,,sink;toilet,0.927,A small closed toilet in a cramped space.
+000000312421.jpg,blur1,blur,1,a black suitcase with a sticker on it,0.375,0.625,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.967,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,blur1,blur,1,a messy bedroom with a messy bed and messy furniture,0.5263,0.4737,bed,,bed;chair,1.058,A messy room with door and bed and chair.
+000000514508.jpg,blur1,blur,1,a man standing in front of a pink bus,0.4211,0.5789,bus;person,bus,person;tv,0.939,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,blur1,blur,1,a woman swinging a tennis racket at a tennis match,0.5556,0.4444,person;tennis racket,,person;sports ball;tennis racket,1.047,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,blur1,blur,1,"a bedroom with a bed, chair and television",0.3333,0.6667,bed;chair;tv,bed,book;chair;couch;tv,0.934,A fluffy white chair that faces away fro a television.
+000000270244.jpg,blur1,blur,1,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.954,A zebra all by itself in the green forest.
+000000173383.jpg,blur1,blur,1,a table with a cake and candles on it,0.3448,0.6552,cake;dining table,,cake;cup;dining table;knife,0.98,A two layer cake sitting on top of a table.
+000000142092.jpg,blur1,blur,1,a pizza with a lot of toppings on it,0.6667,0.3333,pizza,,pizza,0.989,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,blur1,blur,1,people walking down the street with umbrellas,0.4444,0.5556,person;umbrella,,bus;clock;handbag;person;umbrella,0.982,A black and white image with a colored british flag umbrella
+000000382088.jpg,blur1,blur,1,a white horse standing in a pen,0.75,0.25,horse,,horse,0.904,A big and white horse in a dirt cage. 
+000000303818.jpg,blur1,blur,1,a bus is driving down the street in a city,0.381,0.619,bus,,backpack;bus;car;handbag;person,0.984,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,blur1,blur,1,a person in a blue jacket is snowboarding,0.3333,0.6667,person,,person;skis,1.003,A person is trying to ski down a snowy slope.
+000000329323.jpg,blur1,blur,1,a group of people standing around a white object,0.5882,0.4118,person,,person,1.018,A group of people who are standing together.
+000000087038.jpg,blur1,blur,1,a skateboarder is doing a trick on a ramp,0.381,0.619,person,,bicycle;person;skateboard,1.124,A person on a skateboard and bike at a skate park.
+000000085329.jpg,blur1,blur,1,a woman with red hair and green eyes,0.5,0.5,person,,person;tie,1.05,An image of a very cute girl with face piercings.
+000000397133.jpg,blur1,blur,1,a man in a kitchen preparing food for a group,0.5556,0.4444,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,1.095,A man is in a kitchen making pizzas.
+000000238866.jpg,blur1,blur,1,a bunch of donuts sitting on a rack,0.6667,0.3333,donut,,donut,1.054,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,blur1,blur,1,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,1.058,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,blur1,blur,1,a bus is driving down the road with cars,0.4444,0.5556,bus;car,,bus;car;person,1.076,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,blur1,blur,1,a street sign on a pole with a pole attached to it,0.4167,0.5833,,,,1.147,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,blur2,blur,2,a person riding a motorcycle in a building,0.5,0.5,motorcycle;person,,motorcycle;person,1.027,The shiny motorcycle has been put on display.
+000000516316.jpg,blur2,blur,2,a herd of zebras grazing in a field,0.3529,0.6471,zebra,,bird;zebra,1.099,An antilope is eating grass in between two zebra.
+000000143931.jpg,blur2,blur,2,a blue bus with a star on the side,0.6667,0.3333,bus,,bus;person,1.074,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,blur2,blur,2,"a door with a sign on it that says, ' the door is open '",0.3478,0.6522,,,potted plant;vase,1.432,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,blur2,blur,2,a toy truck with two animals and a dog,0.3333,0.6667,dog;truck,dog;truck,bird;cow;giraffe;person;potted plant,1.114,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,blur2,blur,2,a cat is laying in a suitcase on a table,0.6087,0.3913,cat;dining table;suitcase,dining table,book;cat;orange;suitcase,1.12,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,blur2,blur,2,a cat is sitting on a couch with a blanket,0.4762,0.5238,cat;couch,,cat;couch;dog;orange,1.123,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,blur2,blur,2,a man sitting on the ground with birds around him,0.5556,0.4444,bird;person,,bird;handbag;person,1.068,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,blur2,blur,2,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.99,a blue bike parked on a side walk 
+000000562121.jpg,blur2,blur,2,a group of zebras running across a dirt road,0.3,0.7,zebra,,zebra,0.997,Two zebras fighting in a cloud of dust
+000000403817.jpg,blur2,blur,2,a cat sitting on a desk in front of a computer,0.6,0.4,cat;dining table;laptop,,cat;dining table;laptop;tv,1.046,A cat sitting beside a laptop on a desk.
+000000104612.jpg,blur2,blur,2,a plate of food with brocco and brocco,0.6316,0.3684,,,broccoli,1.006,A plate is filled with broccoli and noodles.
+000000308394.jpg,blur2,blur,2,a woman sitting on a train seat with a red chair,0.5833,0.4167,chair;person;train,chair,bench;handbag;person;train;umbrella,1.031,An older woman riding a train while sitting under it's window.
+000000336587.jpg,blur2,blur,2,a stop sign on a pole in the middle of a street,0.5833,0.4167,stop sign,,stop sign;truck,1.081,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,blur2,blur,2,a man standing on the platform with luggage,0.5556,0.4444,person;suitcase,,backpack;handbag;person;suitcase;train,0.956,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,blur2,blur,2,a person riding a wave on a surfboard,0.5882,0.4118,person;surfboard,,person;surfboard,0.988,A surfer is riding a wave in light blue water.
+000000369370.jpg,blur2,blur,2,a plate of sandwiches with meat and vegetables,0.5,0.5,sandwich,,dining table;orange;sandwich,0.934,A sandwich on a plate served with garnish.
+000000206027.jpg,blur2,blur,2,a pizza and a drink on a table,0.5556,0.4444,dining table;pizza,,bottle;dining table;pizza,0.908,A slice of pizza that is on top of a napkin.
+000000438862.jpg,blur2,blur,2,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.981,a group of adults playing soccer on a field
+000000109798.jpg,blur2,blur,2,a plate of donuts with a bottle of wine in the background,0.3478,0.6522,bottle;donut,bottle,dining table;donut,1.26,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,blur2,blur,2,a group of people riding bikes down a street,0.4211,0.5789,bicycle;person,,bicycle;bird;car;motorcycle;person;truck,1.002,People are walking and riding motorcycles on the street
+000000476258.jpg,blur2,blur,2,a person in a yellow shirt riding a skateboard,0.7778,0.2222,person;skateboard,,person;skateboard,1.018,A person in a helmet is riding a skateboard.
+000000400573.jpg,blur2,blur,2,a man eating a dough with a fork in his mouth,0.4762,0.5238,fork;person,fork,donut;person,1.04,A man biting into a doughnut with a sly look.
+000000228144.jpg,blur2,blur,2,a black and white photo of a room with chairs,0.4444,0.5556,chair,,chair;dining table,1.009,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,blur2,blur,2,a child laying on a bed with a light shining on the wall,0.4167,0.5833,bed;person,,bed;person,1.213,A picture of a young boy laying on top of a bed.
+000000349860.jpg,blur2,blur,2,a skateboarder is doing a trick on a ramp,0.5263,0.4737,person,,bench;car;person;skateboard,1.048,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,blur2,blur,2,a young boy is skateboarding on a ramp,0.7059,0.2941,person,,bicycle;person;skateboard,0.958,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,blur2,blur,2,a man holding a piece of chocolate with a cross on it,0.64,0.36,person,,cake;cup;donut;person,1.097,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,blur2,blur,2,a polar bear walking across a small pond,0.6667,0.3333,bear,,bear;bird,0.907,a polar bear following a big winged bird
+000000331352.jpg,blur2,blur,2,a white toilet,0.3636,0.6364,toilet,,sink;toilet,0.704,A small closed toilet in a cramped space.
+000000312421.jpg,blur2,blur,2,a person sitting at a table with an umbrella,0.3529,0.6471,dining table;person;umbrella,,dining table;motorcycle;person;suitcase;umbrella,0.968,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,blur2,blur,2,a messy living room with a lot of furniture,0.4444,0.5556,,,bed;chair,0.934,A messy room with door and bed and chair.
+000000514508.jpg,blur2,blur,2,a woman standing in front of a pink bus,0.3158,0.6842,bus;person,bus,person;tv,0.954,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,blur2,blur,2,a tennis player is serving the ball,0.5333,0.4667,person;sports ball,,person;sports ball;tennis racket,0.859,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,blur2,blur,2,"a bedroom with a bed, chair and television",0.3333,0.6667,bed;chair;tv,bed,book;chair;couch;tv,0.957,A fluffy white chair that faces away fro a television.
+000000270244.jpg,blur2,blur,2,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.955,A zebra all by itself in the green forest.
+000000173383.jpg,blur2,blur,2,a table with a cake and candles on it,0.3448,0.6552,cake;dining table,,cake;cup;dining table;knife,1.006,A two layer cake sitting on top of a table.
+000000142092.jpg,blur2,blur,2,a pizza sitting on a table with a knife,0.4444,0.5556,dining table;knife;pizza,dining table;knife,pizza,0.967,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,blur2,blur,2,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.023,A black and white image with a colored british flag umbrella
+000000382088.jpg,blur2,blur,2,a white horse standing in a pen,0.75,0.25,horse,,horse,0.89,A big and white horse in a dirt cage. 
+000000303818.jpg,blur2,blur,2,a bus is driving down the street in a city,0.381,0.619,bus,,backpack;bus;car;handbag;person,1.019,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,blur2,blur,2,a person in a blue jacket and red pants is snowboarding,0.2857,0.7143,person,,person;skis,1.091,A person is trying to ski down a snowy slope.
+000000329323.jpg,blur2,blur,2,a crowd of people standing around a man in a white shirt,0.4348,0.5652,person,,person,1.097,A group of people who are standing together.
+000000087038.jpg,blur2,blur,2,a skate park with a lot of skates and people,0.3,0.7,person,,bicycle;person;skateboard,1.029,A person on a skateboard and bike at a skate park.
+000000085329.jpg,blur2,blur,2,a woman with long red hair and green eyes,0.4762,0.5238,person,,person;tie,0.974,An image of a very cute girl with face piercings.
+000000397133.jpg,blur2,blur,2,a man in a kitchen preparing food,0.6667,0.3333,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.86,A man is in a kitchen making pizzas.
+000000238866.jpg,blur2,blur,2,a bunch of donuts sitting on a grill,0.5556,0.4444,donut,,donut,0.935,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,blur2,blur,2,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.972,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,blur2,blur,2,a bus is driving down the road,0.5,0.5,bus,,bus;car;person,0.904,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,blur2,blur,2,a pole with a sign on it,0.6316,0.3684,,,,0.889,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,blur3,blur,3,a person is skating on a rink,0.4,0.6,person,,motorcycle;person,0.891,The shiny motorcycle has been put on display.
+000000516316.jpg,blur3,blur,3,a herd of horses grazing in a field,0.25,0.75,horse,horse,bird;zebra,0.923,An antilope is eating grass in between two zebra.
+000000143931.jpg,blur3,blur,3,a blue truck with a white trailer on the side,0.5455,0.4545,truck,truck,bus;person,1.029,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,blur3,blur,3,a large room with a large door and a large window,0.4545,0.5455,,,potted plant;vase,1.11,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,blur3,blur,3,a small dog and a gi in a room,0.2222,0.7778,dog,dog,bird;cow;giraffe;person;potted plant,0.957,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,blur3,blur,3,a person laying on a bed with a blanket,0.4211,0.5789,bed;person,bed;person,book;cat;orange;suitcase,0.983,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,blur3,blur,3,a bunch of orange and white chairs,0.25,0.75,chair;orange,chair,cat;couch;dog;orange,0.863,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,blur3,blur,3,a man and a woman walking in a park,0.3529,0.6471,person,,bird;handbag;person,0.921,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,blur3,blur,3,a blurry image of a person riding a bike,0.3158,0.6842,bicycle;person,person,bicycle;car;traffic light;truck,0.995,a blue bike parked on a side walk 
+000000562121.jpg,blur3,blur,3,a blur of a person riding a bike on a dirt road,0.2609,0.7391,bicycle;person,bicycle;person,zebra,1.064,Two zebras fighting in a cloud of dust
+000000403817.jpg,blur3,blur,3,a cat sitting on a desk in front of a computer,0.6,0.4,cat;dining table;laptop,,cat;dining table;laptop;tv,1.02,A cat sitting beside a laptop on a desk.
+000000104612.jpg,blur3,blur,3,a black plate with a black bowl of food,0.4,0.6,bowl,bowl,broccoli,0.976,A plate is filled with broccoli and noodles.
+000000308394.jpg,blur3,blur,3,a woman sitting on a red chair in a room,0.5217,0.4783,chair;person,chair,bench;handbag;person;train;umbrella,1.03,An older woman riding a train while sitting under it's window.
+000000336587.jpg,blur3,blur,3,a stop sign on a street corner,0.6316,0.3684,stop sign,,stop sign;truck,0.907,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,blur3,blur,3,a man standing next to a train platform with luggage,0.7619,0.2381,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.004,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,blur3,blur,3,a surfer is riding a wave in the ocean,0.7368,0.2632,person,,person;surfboard,0.953,A surfer is riding a wave in light blue water.
+000000369370.jpg,blur3,blur,3,a plate of sandwiches with different toppings on them,0.3529,0.6471,sandwich,,dining table;orange;sandwich,1.022,A sandwich on a plate served with garnish.
+000000206027.jpg,blur3,blur,3,a pizza and a drink on a table,0.5556,0.4444,dining table;pizza,,bottle;dining table;pizza,0.922,A slice of pizza that is on top of a napkin.
+000000438862.jpg,blur3,blur,3,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.918,a group of adults playing soccer on a field
+000000109798.jpg,blur3,blur,3,a bottle of wine and two donuts,0.25,0.75,bottle;donut,bottle,dining table;donut,0.906,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,blur3,blur,3,a group of people walking down a street,0.4444,0.5556,person,,bicycle;bird;car;motorcycle;person;truck,0.886,People are walking and riding motorcycles on the street
+000000476258.jpg,blur3,blur,3,a person in a yellow jacket is walking,0.5882,0.4118,person,,person;skateboard,0.889,A person in a helmet is riding a skateboard.
+000000400573.jpg,blur3,blur,3,a man eating a hot dog,0.6154,0.3846,hot dog;person,hot dog,donut;person,0.857,A man biting into a doughnut with a sly look.
+000000228144.jpg,blur3,blur,3,a black and white photo of a laptop,0.4348,0.5652,laptop,laptop,chair;dining table,0.905,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,blur3,blur,3,a bed with a white comforter and a pink flowered comforter,0.2727,0.7273,bed,,bed;person,1.14,A picture of a young boy laying on top of a bed.
+000000349860.jpg,blur3,blur,3,a person is doing a trick on a skateboard,0.5263,0.4737,person;skateboard,,bench;car;person;skateboard,1.027,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,blur3,blur,3,a person is skateboarding on a ramp,0.5333,0.4667,person,,bicycle;person;skateboard,0.921,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,blur3,blur,3,a person holding a cell phone with a cross on it,0.6667,0.3333,cell phone;person,cell phone,cake;cup;donut;person,1.064,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,blur3,blur,3,a polar bear standing in front of a waterfall,0.4706,0.5294,bear,,bear;bird,0.939,a polar bear following a big winged bird
+000000331352.jpg,blur3,blur,3,a white toilet,0.3636,0.6364,toilet,,sink;toilet,0.723,A small closed toilet in a cramped space.
+000000312421.jpg,blur3,blur,3,a person is sitting in a chair with a laptop,0.3,0.7,chair;laptop;person,chair;laptop,dining table;motorcycle;person;suitcase;umbrella,0.982,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,blur3,blur,3,a room with a lot of furniture and a lot of lights,0.381,0.619,,,bed;chair,1.09,A messy room with door and bed and chair.
+000000514508.jpg,blur3,blur,3,a pink toy car with a woman standing in front of it,0.2727,0.7273,car;person,car,person;tv,1.058,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,blur3,blur,3,a tennis player is hitting the ball with his racket,0.5556,0.4444,person;sports ball;tennis racket,,person;sports ball;tennis racket,1.081,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,blur3,blur,3,"a room with a bed, television and a chair",0.3333,0.6667,bed;chair;tv,bed,book;chair;couch;tv,1.11,A fluffy white chair that faces away fro a television.
+000000270244.jpg,blur3,blur,3,a zebra is walking through the grass,0.5,0.5,zebra,,zebra,0.888,A zebra all by itself in the green forest.
+000000173383.jpg,blur3,blur,3,a room with a large white cake on the table,0.4211,0.5789,cake;dining table,,cake;cup;dining table;knife,0.992,A two layer cake sitting on top of a table.
+000000142092.jpg,blur3,blur,3,a pizza with cheese and vegetables on it,0.5882,0.4118,pizza,,pizza,0.91,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,blur3,blur,3,a person walking down a street with an umbrella,0.3636,0.6364,person;umbrella,,bus;clock;handbag;person;umbrella,0.949,A black and white image with a colored british flag umbrella
+000000382088.jpg,blur3,blur,3,a white horse standing on a dirt field,0.8889,0.1111,horse,,horse,0.916,A big and white horse in a dirt cage. 
+000000303818.jpg,blur3,blur,3,a bus is driving down the street in the city,0.3333,0.6667,bus,,backpack;bus;car;handbag;person,0.992,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,blur3,blur,3,a person on skis in the snow,0.7059,0.2941,person;skis,,person;skis,0.898,A person is trying to ski down a snowy slope.
+000000329323.jpg,blur3,blur,3,a crowd of people standing around a tent,0.5263,0.4737,person,,person,0.89,A group of people who are standing together.
+000000087038.jpg,blur3,blur,3,a blurry image of a crowd of people walking around a shopping center,0.25,0.75,person,,bicycle;person;skateboard,1.18,A person on a skateboard and bike at a skate park.
+000000085329.jpg,blur3,blur,3,a woman with long red hair and green eyes,0.4762,0.5238,person,,person;tie,0.956,An image of a very cute girl with face piercings.
+000000397133.jpg,blur3,blur,3,a restaurant with a large wooden table and chairs,0.2667,0.7333,chair;dining table,chair,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.918,A man is in a kitchen making pizzas.
+000000238866.jpg,blur3,blur,3,a bunch of white flowers sitting on top of a table,0.381,0.619,dining table,dining table,donut,0.995,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,blur3,blur,3,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.963,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,blur3,blur,3,a blurry view of a street with cars driving on it,0.3,0.7,car,,bus;car;person,1.129,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,blur3,blur,3,a street sign with a pole and a street sign,0.4545,0.5455,,,,1.083,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,noise1,noise,1,a motorcycle on display,0.6154,0.3846,motorcycle,,motorcycle;person,0.76,The shiny motorcycle has been put on display.
+000000516316.jpg,noise1,noise,1,a group of zebras grazing in a field,0.3529,0.6471,zebra,,bird;zebra,0.989,An antilope is eating grass in between two zebra.
+000000143931.jpg,noise1,noise,1,a blue bus with a star on the side,0.6667,0.3333,bus,,bus;person,0.94,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,noise1,noise,1,a building with a bunch of flowers in front of it,0.375,0.625,,,potted plant;vase,1.033,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,noise1,noise,1,a toy car,0.1667,0.8333,car,car,bird;cow;giraffe;person;potted plant,0.686,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,noise1,noise,1,a cat sitting on top of a suitcase,0.5556,0.4444,cat;suitcase,,book;cat;orange;suitcase,0.91,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,noise1,noise,1,two cats and a dog sleeping on a couch,0.5714,0.4286,cat;couch;dog,,cat;couch;dog;orange,0.954,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,noise1,noise,1,a woman sitting on a ledge with pigeons,0.5185,0.4815,bird;person,,bird;handbag;person,0.946,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,noise1,noise,1,a bicycle parked on the side of the street,0.4706,0.5294,bicycle,,bicycle;car;traffic light;truck,0.93,a blue bike parked on a side walk 
+000000562121.jpg,noise1,noise,1,a zebra is running in the grass,0.2222,0.7778,zebra,,zebra,0.877,Two zebras fighting in a cloud of dust
+000000403817.jpg,noise1,noise,1,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,1.023,A cat sitting beside a laptop on a desk.
+000000104612.jpg,noise1,noise,1,a black plate with food,0.4615,0.5385,,,broccoli,0.786,A plate is filled with broccoli and noodles.
+000000308394.jpg,noise1,noise,1,a woman sitting on a train seat with a pillow,0.6087,0.3913,person;train,,bench;handbag;person;train;umbrella,1.039,An older woman riding a train while sitting under it's window.
+000000336587.jpg,noise1,noise,1,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.036,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,noise1,noise,1,a man standing on a train platform with a bunch of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.097,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,noise1,noise,1,a man riding a wave on a surfboard,0.5263,0.4737,person;surfboard,,person;surfboard,0.952,A surfer is riding a wave in light blue water.
+000000369370.jpg,noise1,noise,1,a plate of food with a sandwich and a drink,0.381,0.619,sandwich,,dining table;orange;sandwich,1.029,A sandwich on a plate served with garnish.
+000000206027.jpg,noise1,noise,1,a slice of pizza,0.5714,0.4286,pizza,,bottle;dining table;pizza,0.732,A slice of pizza that is on top of a napkin.
+000000438862.jpg,noise1,noise,1,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.965,a group of adults playing soccer on a field
+000000109798.jpg,noise1,noise,1,a bottle of wine,0.3077,0.6923,bottle,bottle,dining table;donut,0.783,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,noise1,noise,1,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.96,People are walking and riding motorcycles on the street
+000000476258.jpg,noise1,noise,1,a man in a yellow jacket,0.4,0.6,person,,person;skateboard,0.811,A person in a helmet is riding a skateboard.
+000000400573.jpg,noise1,noise,1,a man eating a dough with a bite,0.5556,0.4444,person,,donut;person,0.921,A man biting into a doughnut with a sly look.
+000000228144.jpg,noise1,noise,1,a mirror on the wall,0.3077,0.6923,,,chair;dining table,0.794,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,noise1,noise,1,a child laying on a bed in a room,0.5,0.5,bed;person,,bed;person,1.002,A picture of a young boy laying on top of a bed.
+000000349860.jpg,noise1,noise,1,a man on a skateboard doing a trick,0.5556,0.4444,person;skateboard,,bench;car;person;skateboard,0.913,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,noise1,noise,1,a boy on a skateboard,0.7143,0.2857,person;skateboard,,bicycle;person;skateboard,0.81,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,noise1,noise,1,a man holding a chocolate covered dough with a cross on it,0.64,0.36,person,,cake;cup;donut;person,1.077,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,noise1,noise,1,a polar bear standing on a rock,0.5333,0.4667,bear,,bear;bird,0.878,a polar bear following a big winged bird
+000000331352.jpg,noise1,noise,1,a toilet with a seat and a tank,0.5,0.5,toilet,,sink;toilet,0.909,A small closed toilet in a cramped space.
+000000312421.jpg,noise1,noise,1,a suitcase with stickers on it,0.5714,0.4286,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.907,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,noise1,noise,1,a messy living room with a messy bed,0.5882,0.4118,bed,,bed;chair,0.932,A messy room with door and bed and chair.
+000000514508.jpg,noise1,noise,1,a woman in a white dress,0.375,0.625,person,,person;tv,0.846,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,noise1,noise,1,a woman swinging a tennis racket at a tennis match,0.5556,0.4444,person;tennis racket,,person;sports ball;tennis racket,1.095,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,noise1,noise,1,a white chair,0.4615,0.5385,chair,,book;chair;couch;tv,0.755,A fluffy white chair that faces away fro a television.
+000000270244.jpg,noise1,noise,1,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.98,A zebra all by itself in the green forest.
+000000173383.jpg,noise1,noise,1,a white cake with blue ribbon,0.3846,0.6154,cake,,cake;cup;dining table;knife,0.817,A two layer cake sitting on top of a table.
+000000142092.jpg,noise1,noise,1,a pizza on a cutting board,0.625,0.375,pizza,,pizza,0.833,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,noise1,noise,1,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.072,A black and white image with a colored british flag umbrella
+000000382088.jpg,noise1,noise,1,a horse standing in a pen with a mountain in the background,0.4762,0.5238,horse,,horse,1.065,A big and white horse in a dirt cage. 
+000000303818.jpg,noise1,noise,1,a bus is stopped at a crosswalk,0.3333,0.6667,bus,,backpack;bus;car;handbag;person,0.898,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,noise1,noise,1,a person on a snowboard in the snow,0.5556,0.4444,person;snowboard,snowboard,person;skis,0.997,A person is trying to ski down a snowy slope.
+000000329323.jpg,noise1,noise,1,a group of people sitting on a boat,0.5,0.5,boat;person,boat,person,1.026,A group of people who are standing together.
+000000087038.jpg,noise1,noise,1,a skate park with a man doing a trick,0.381,0.619,person,,bicycle;person;skateboard,0.979,A person on a skateboard and bike at a skate park.
+000000085329.jpg,noise1,noise,1,a woman with red hair and piercings,0.5333,0.4667,person,,person;tie,0.921,An image of a very cute girl with face piercings.
+000000397133.jpg,noise1,noise,1,a woman standing in a kitchen with pots and pans,0.5263,0.4737,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,1.075,A man is in a kitchen making pizzas.
+000000238866.jpg,noise1,noise,1,a bunch of donuts,0.4286,0.5714,donut,,donut,0.814,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,noise1,noise,1,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.955,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,noise1,noise,1,a bus is driving down a busy street,0.6316,0.3684,bus,,bus;car;person,0.956,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,noise1,noise,1,a pole with a sign,0.5882,0.4118,,,,0.765,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,noise2,noise,2,a motorcycle on display,0.6154,0.3846,motorcycle,,motorcycle;person,0.721,The shiny motorcycle has been put on display.
+000000516316.jpg,noise2,noise,2,a group of zebras grazing in a field,0.3529,0.6471,zebra,,bird;zebra,0.945,An antilope is eating grass in between two zebra.
+000000143931.jpg,noise2,noise,2,a blue bus with a star on the side,0.6667,0.3333,bus,,bus;person,0.96,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,noise2,noise,2,a door in a building with a sign on it,0.381,0.619,,,potted plant;vase,1.014,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,noise2,noise,2,a toy car with a gi and a gi,0.3333,0.6667,car,car,bird;cow;giraffe;person;potted plant,0.962,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,noise2,noise,2,a cat sitting on top of a suitcase,0.5556,0.4444,cat;suitcase,,book;cat;orange;suitcase,0.91,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,noise2,noise,2,two cats and a dog sleeping on a couch,0.5714,0.4286,cat;couch;dog,,cat;couch;dog;orange,0.956,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,noise2,noise,2,a woman sitting on a ledge with pigeons,0.5185,0.4815,bird;person,,bird;handbag;person,0.915,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,noise2,noise,2,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.965,a blue bike parked on a side walk 
+000000562121.jpg,noise2,noise,2,a herd of zebras,0.3333,0.6667,zebra,,zebra,0.792,Two zebras fighting in a cloud of dust
+000000403817.jpg,noise2,noise,2,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,0.952,A cat sitting beside a laptop on a desk.
+000000104612.jpg,noise2,noise,2,a black plate with a black rim,0.4,0.6,,,broccoli,0.845,A plate is filled with broccoli and noodles.
+000000308394.jpg,noise2,noise,2,a woman sitting on a train seat with a pillow,0.6087,0.3913,person;train,,bench;handbag;person;train;umbrella,0.958,An older woman riding a train while sitting under it's window.
+000000336587.jpg,noise2,noise,2,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.028,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,noise2,noise,2,a man standing on a train platform with luggage,0.6316,0.3684,person;suitcase;train,,backpack;handbag;person;suitcase;train,0.942,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,noise2,noise,2,a man riding a wave on a surfboard,0.5263,0.4737,person;surfboard,,person;surfboard,0.954,A surfer is riding a wave in light blue water.
+000000369370.jpg,noise2,noise,2,a plate of food with a sandwich and a drink,0.381,0.619,sandwich,,dining table;orange;sandwich,1.004,A sandwich on a plate served with garnish.
+000000206027.jpg,noise2,noise,2,a slice of pizza on a paper plate,0.6667,0.3333,pizza,,bottle;dining table;pizza,0.919,A slice of pizza that is on top of a napkin.
+000000438862.jpg,noise2,noise,2,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.936,a group of adults playing soccer on a field
+000000109798.jpg,noise2,noise,2,a bottle of wine,0.3077,0.6923,bottle,bottle,dining table;donut,0.748,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,noise2,noise,2,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.981,People are walking and riding motorcycles on the street
+000000476258.jpg,noise2,noise,2,a man in a yellow jacket,0.4,0.6,person,,person;skateboard,0.829,A person in a helmet is riding a skateboard.
+000000400573.jpg,noise2,noise,2,a man eating a dough with a bite,0.5556,0.4444,person,,donut;person,0.908,A man biting into a doughnut with a sly look.
+000000228144.jpg,noise2,noise,2,a black and white photo of a person sitting in a chair,0.3704,0.6296,chair;person,person,chair;dining table,1.124,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,noise2,noise,2,a child is sleeping on a bed in a room,0.4762,0.5238,bed;person,,bed;person,0.985,A picture of a young boy laying on top of a bed.
+000000349860.jpg,noise2,noise,2,a man is doing a trick on a skateboard,0.6316,0.3684,person;skateboard,,bench;car;person;skateboard,0.974,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,noise2,noise,2,a young boy is skateboarding on a ramp,0.7059,0.2941,person,,bicycle;person;skateboard,0.943,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,noise2,noise,2,a man holding a chocolate covered dough with a cross on it,0.64,0.36,person,,cake;cup;donut;person,1.061,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,noise2,noise,2,a polar bear standing on a rock in a pond,0.6,0.4,bear,,bear;bird,0.967,a polar bear following a big winged bird
+000000331352.jpg,noise2,noise,2,a toilet with a seat and a seat on it,0.4444,0.5556,toilet,,sink;toilet,1.007,A small closed toilet in a cramped space.
+000000312421.jpg,noise2,noise,2,a suitcase with stickers on it,0.5714,0.4286,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.899,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,noise2,noise,2,a messy living room with a messy bed,0.5882,0.4118,bed,,bed;chair,0.952,A messy room with door and bed and chair.
+000000514508.jpg,noise2,noise,2,a woman standing in front of a bus,0.3333,0.6667,bus;person,bus,person;tv,0.894,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,noise2,noise,2,a woman swinging a tennis racket at a tennis match,0.5556,0.4444,person;tennis racket,,person;sports ball;tennis racket,1.016,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,noise2,noise,2,"a bedroom with a bed, a television and a chair",0.3,0.7,bed;chair;tv,bed,book;chair;couch;tv,0.993,A fluffy white chair that faces away fro a television.
+000000270244.jpg,noise2,noise,2,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.926,A zebra all by itself in the green forest.
+000000173383.jpg,noise2,noise,2,a white cake with blue ribbon,0.3846,0.6154,cake,,cake;cup;dining table;knife,0.816,A two layer cake sitting on top of a table.
+000000142092.jpg,noise2,noise,2,a pizza on a cutting board,0.625,0.375,pizza,,pizza,0.845,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,noise2,noise,2,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.027,A black and white image with a colored british flag umbrella
+000000382088.jpg,noise2,noise,2,a white horse standing in a fenced area,0.7059,0.2941,horse,,horse,0.965,A big and white horse in a dirt cage. 
+000000303818.jpg,noise2,noise,2,a bus is stopped at a crosswalk in a city,0.4167,0.5833,bus,,backpack;bus;car;handbag;person,1.047,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,noise2,noise,2,a person on a snowboard in the snow,0.5556,0.4444,person;snowboard,snowboard,person;skis,1.055,A person is trying to ski down a snowy slope.
+000000329323.jpg,noise2,noise,2,a group of people sitting on top of a boat,0.4444,0.5556,boat;person,boat,person,1.027,A group of people who are standing together.
+000000087038.jpg,noise2,noise,2,a skate park with a man doing a trick,0.381,0.619,person,,bicycle;person;skateboard,1.06,A person on a skateboard and bike at a skate park.
+000000085329.jpg,noise2,noise,2,a woman with red hair and piercings,0.5333,0.4667,person,,person;tie,0.93,An image of a very cute girl with face piercings.
+000000397133.jpg,noise2,noise,2,a woman standing in a kitchen with a bunch of pots,0.5,0.5,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,1.041,A man is in a kitchen making pizzas.
+000000238866.jpg,noise2,noise,2,a black and white photo of doughs on a grill,0.5714,0.4286,,,donut,1.061,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,noise2,noise,2,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,1.013,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,noise2,noise,2,a bus is driving down a busy street,0.6316,0.3684,bus,,bus;car;person,0.923,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,noise2,noise,2,a pole with a sign,0.5882,0.4118,,,,0.798,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,noise3,noise,3,a motorcycle is on display in a show room,0.6667,0.3333,motorcycle,,motorcycle;person,0.972,The shiny motorcycle has been put on display.
+000000516316.jpg,noise3,noise,3,a group of zebras grazing in a field,0.3529,0.6471,zebra,,bird;zebra,0.969,An antilope is eating grass in between two zebra.
+000000143931.jpg,noise3,noise,3,a blue bus with a sign that says ' stop brown ',0.3636,0.6364,bus,,bus;person,1.089,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,noise3,noise,3,a door in a building with a sign on it,0.381,0.619,,,potted plant;vase,1.017,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,noise3,noise,3,a group of miniature animals standing next to a red cart,0.3478,0.6522,,,bird;cow;giraffe;person;potted plant,1.04,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,noise3,noise,3,a cat sitting in a suitcase on a bed,0.5263,0.4737,bed;cat;suitcase,bed,book;cat;orange;suitcase,0.966,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,noise3,noise,3,two cats sleeping on a couch,0.3529,0.6471,cat;couch,,cat;couch;dog;orange,0.857,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,noise3,noise,3,a woman sitting on a ledge with birds around her,0.5263,0.4737,bird;person,,bird;handbag;person,0.982,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,noise3,noise,3,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.97,a blue bike parked on a side walk 
+000000562121.jpg,noise3,noise,3,a zebra is running in the grass,0.2222,0.7778,zebra,,zebra,0.857,Two zebras fighting in a cloud of dust
+000000403817.jpg,noise3,noise,3,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,0.984,A cat sitting beside a laptop on a desk.
+000000104612.jpg,noise3,noise,3,a black plate with a salad on it,0.375,0.625,,,broccoli,0.903,A plate is filled with broccoli and noodles.
+000000308394.jpg,noise3,noise,3,a woman sitting on a train seat with a pillow,0.6087,0.3913,person;train,,bench;handbag;person;train;umbrella,0.978,An older woman riding a train while sitting under it's window.
+000000336587.jpg,noise3,noise,3,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.014,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,noise3,noise,3,a man standing on a train platform with a bunch of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.043,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,noise3,noise,3,a person riding a surf board in the ocean,0.6667,0.3333,person,,person;surfboard,0.963,A surfer is riding a wave in light blue water.
+000000369370.jpg,noise3,noise,3,a plate of sandwiches and a sandwich with a drink,0.4444,0.5556,sandwich,,dining table;orange;sandwich,0.997,A sandwich on a plate served with garnish.
+000000206027.jpg,noise3,noise,3,a slice of pizza on a plate with a drink,0.6,0.4,pizza,,bottle;dining table;pizza,1.013,A slice of pizza that is on top of a napkin.
+000000438862.jpg,noise3,noise,3,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.943,a group of adults playing soccer on a field
+000000109798.jpg,noise3,noise,3,a plate of donuts,0.4,0.6,donut,,dining table;donut,0.805,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,noise3,noise,3,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.977,People are walking and riding motorcycles on the street
+000000476258.jpg,noise3,noise,3,a man in a yellow jacket is skateboarding,0.4706,0.5294,person,,person;skateboard,0.998,A person in a helmet is riding a skateboard.
+000000400573.jpg,noise3,noise,3,a man eating a piece of pizza in a park,0.4762,0.5238,person;pizza,pizza,donut;person,1.047,A man biting into a doughnut with a sly look.
+000000228144.jpg,noise3,noise,3,a black and white photo of a person sitting in a chair,0.3704,0.6296,chair;person,person,chair;dining table,1.083,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,noise3,noise,3,a bed with a floral comforter,0.3529,0.6471,bed,,bed;person,0.908,A picture of a young boy laying on top of a bed.
+000000349860.jpg,noise3,noise,3,a man is doing a trick on a skateboard,0.6316,0.3684,person;skateboard,,bench;car;person;skateboard,1.093,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,noise3,noise,3,a boy is skateboarding on a ramp,0.625,0.375,person,,bicycle;person;skateboard,0.925,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,noise3,noise,3,a person holding a piece of chocolate with a star on it,0.72,0.28,person,,cake;cup;donut;person,1.099,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,noise3,noise,3,a polar bear is walking across a small pond,0.6316,0.3684,bear,,bear;bird,0.951,a polar bear following a big winged bird
+000000331352.jpg,noise3,noise,3,a white toilet,0.3636,0.6364,toilet,,sink;toilet,0.744,A small closed toilet in a cramped space.
+000000312421.jpg,noise3,noise,3,a suitcase sitting on top of a table,0.75,0.25,dining table;suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.929,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,noise3,noise,3,a living room with a couch and a fire place,0.4211,0.5789,couch,couch,bed;chair,1.018,A messy room with door and bed and chair.
+000000514508.jpg,noise3,noise,3,a woman standing in front of a bus,0.3333,0.6667,bus;person,bus,person;tv,0.959,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,noise3,noise,3,a tennis player is hitting the ball with his racket,0.5556,0.4444,person;sports ball;tennis racket,,person;sports ball;tennis racket,1.051,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,noise3,noise,3,"a bedroom with a bed, a television and a chair",0.3,0.7,bed;chair;tv,bed,book;chair;couch;tv,1.059,A fluffy white chair that faces away fro a television.
+000000270244.jpg,noise3,noise,3,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.962,A zebra all by itself in the green forest.
+000000173383.jpg,noise3,noise,3,a white cake with blue and red decorations,0.4286,0.5714,cake,,cake;cup;dining table;knife,0.916,A two layer cake sitting on top of a table.
+000000142092.jpg,noise3,noise,3,a pizza with a lot of toppings on it,0.6667,0.3333,pizza,,pizza,1.016,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,noise3,noise,3,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.049,A black and white image with a colored british flag umbrella
+000000382088.jpg,noise3,noise,3,a white horse standing in a fenced area,0.7059,0.2941,horse,,horse,0.998,A big and white horse in a dirt cage. 
+000000303818.jpg,noise3,noise,3,a bus is stopped at a crosswalk in a busy city,0.4,0.6,bus,,backpack;bus;car;handbag;person,1.08,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,noise3,noise,3,a person on a snowboard in the snow,0.5556,0.4444,person;snowboard,snowboard,person;skis,0.939,A person is trying to ski down a snowy slope.
+000000329323.jpg,noise3,noise,3,a group of people standing around a boat,0.625,0.375,boat;person,boat,person,0.923,A group of people who are standing together.
+000000087038.jpg,noise3,noise,3,a skateboarder is doing a trick on a ramp,0.381,0.619,person,,bicycle;person;skateboard,1.062,A person on a skateboard and bike at a skate park.
+000000085329.jpg,noise3,noise,3,a woman with red hair and piercings on her face,0.6364,0.3636,person,,person;tie,1.104,An image of a very cute girl with face piercings.
+000000397133.jpg,noise3,noise,3,a woman standing in a kitchen with a bunch of vegetables,0.5,0.5,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,1.089,A man is in a kitchen making pizzas.
+000000238866.jpg,noise3,noise,3,a black and white photo of doughs on a grill,0.5714,0.4286,,,donut,1.034,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,noise3,noise,3,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,1.001,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,noise3,noise,3,a bus is driving down a busy street,0.6316,0.3684,bus,,bus;car;person,0.924,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,noise3,noise,3,a pole with a sign,0.5882,0.4118,,,,0.852,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,dark1,dark,1,a motorcycle is on display in a show room,0.6667,0.3333,motorcycle,,motorcycle;person,0.941,The shiny motorcycle has been put on display.
+000000516316.jpg,dark1,dark,1,the zebras are grazing,0.3077,0.6923,zebra,,bird;zebra,0.773,An antilope is eating grass in between two zebra.
+000000143931.jpg,dark1,dark,1,a bus with a sign on the side of it,0.8182,0.1818,bus,,bus;person,0.999,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,dark1,dark,1,a wall with a bunch of flowers,0.3571,0.6429,,,potted plant;vase,0.875,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,dark1,dark,1,a toy car,0.1667,0.8333,car,car,bird;cow;giraffe;person;potted plant,0.759,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,dark1,dark,1,a cat sitting on top of a suitcase,0.5556,0.4444,cat;suitcase,,book;cat;orange;suitcase,0.947,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,dark1,dark,1,two cats and a dog sleeping on a couch,0.5714,0.4286,cat;couch;dog,,cat;couch;dog;orange,0.96,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,dark1,dark,1,a woman sitting on a ledge with pigeons,0.5185,0.4815,bird;person,,bird;handbag;person,0.958,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,dark1,dark,1,a bike parked on the sidewalk,0.5714,0.4286,bicycle,,bicycle;car;traffic light;truck,0.793,a blue bike parked on a side walk 
+000000562121.jpg,dark1,dark,1,a zebra running in the grass,0.2353,0.7647,zebra,,zebra,0.827,Two zebras fighting in a cloud of dust
+000000403817.jpg,dark1,dark,1,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,0.987,A cat sitting beside a laptop on a desk.
+000000104612.jpg,dark1,dark,1,a black plate with food,0.4615,0.5385,,,broccoli,0.765,A plate is filled with broccoli and noodles.
+000000308394.jpg,dark1,dark,1,a woman sitting on a train seat,0.6,0.4,person;train,,bench;handbag;person;train;umbrella,0.844,An older woman riding a train while sitting under it's window.
+000000336587.jpg,dark1,dark,1,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.079,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,dark1,dark,1,a man standing on a train platform with a bunch of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.099,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,dark1,dark,1,a person on a surf board riding a wave,0.6,0.4,person,,person;surfboard,0.935,A surfer is riding a wave in light blue water.
+000000369370.jpg,dark1,dark,1,a sandwich with meat and vegetables on a plate,0.5882,0.4118,sandwich,,dining table;orange;sandwich,0.951,A sandwich on a plate served with garnish.
+000000206027.jpg,dark1,dark,1,a slice of pizza on a table with a drink,0.7,0.3,dining table;pizza,,bottle;dining table;pizza,1.004,A slice of pizza that is on top of a napkin.
+000000438862.jpg,dark1,dark,1,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.935,a group of adults playing soccer on a field
+000000109798.jpg,dark1,dark,1,a white plate with dont,0.375,0.625,,,dining table;donut,0.845,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,dark1,dark,1,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.992,People are walking and riding motorcycles on the street
+000000476258.jpg,dark1,dark,1,a man in a yellow jacket,0.4,0.6,person,,person;skateboard,0.833,A person in a helmet is riding a skateboard.
+000000400573.jpg,dark1,dark,1,a man eating a donut,0.8333,0.1667,donut;person,,donut;person,0.833,A man biting into a doughnut with a sly look.
+000000228144.jpg,dark1,dark,1,a mirror on the wall,0.3077,0.6923,,,chair;dining table,0.791,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,dark1,dark,1,a baby sleeping on a bed with a blue curtain,0.4762,0.5238,bed;person,,bed;person,1.076,A picture of a young boy laying on top of a bed.
+000000349860.jpg,dark1,dark,1,a man on a skateboard,0.5714,0.4286,person;skateboard,,bench;car;person;skateboard,0.884,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,dark1,dark,1,a boy on a skateboard,0.7143,0.2857,person;skateboard,,bicycle;person;skateboard,0.848,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,dark1,dark,1,a man holding a chocolate covered dough with a cross on it,0.64,0.36,person,,cake;cup;donut;person,1.095,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,dark1,dark,1,a polar bear standing on a rock,0.5333,0.4667,bear,,bear;bird,0.93,a polar bear following a big winged bird
+000000331352.jpg,dark1,dark,1,a toilet with a tank and a tankless toilet,0.4706,0.5294,toilet,,sink;toilet,1.108,A small closed toilet in a cramped space.
+000000312421.jpg,dark1,dark,1,a black suitcase,0.3333,0.6667,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.744,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,dark1,dark,1,a messy bedroom with a bed and a chair,0.6667,0.3333,bed;chair,,bed;chair,1.01,A messy room with door and bed and chair.
+000000514508.jpg,dark1,dark,1,a woman in a white robe,0.375,0.625,person,,person;tv,0.858,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,dark1,dark,1,a woman swinging a tennis racket at a tennis match,0.5556,0.4444,person;tennis racket,,person;sports ball;tennis racket,1.072,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,dark1,dark,1,a white chair,0.4615,0.5385,chair,,book;chair;couch;tv,0.721,A fluffy white chair that faces away fro a television.
+000000270244.jpg,dark1,dark,1,a zebra standing in a field,0.8,0.2,zebra,,zebra,0.879,A zebra all by itself in the green forest.
+000000173383.jpg,dark1,dark,1,a white cake with blue ribbon,0.3846,0.6154,cake,,cake;cup;dining table;knife,0.838,A two layer cake sitting on top of a table.
+000000142092.jpg,dark1,dark,1,a pizza on a cutting board,0.625,0.375,pizza,,pizza,0.829,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,dark1,dark,1,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.154,A black and white image with a colored british flag umbrella
+000000382088.jpg,dark1,dark,1,a white horse,0.5,0.5,horse,,horse,0.718,A big and white horse in a dirt cage. 
+000000303818.jpg,dark1,dark,1,a bus is driving down a street with people,0.4,0.6,bus;person,,backpack;bus;car;handbag;person,0.964,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,dark1,dark,1,a person in a blue jacket is snowboarding,0.3333,0.6667,person,,person;skis,0.98,A person is trying to ski down a snowy slope.
+000000329323.jpg,dark1,dark,1,a group of people standing around a man in a white suit,0.5,0.5,person,,person,1.099,A group of people who are standing together.
+000000087038.jpg,dark1,dark,1,a man riding a skateboard on a cement surface,0.4762,0.5238,person;skateboard,,bicycle;person;skateboard,0.996,A person on a skateboard and bike at a skate park.
+000000085329.jpg,dark1,dark,1,a woman with red hair,0.4615,0.5385,person,,person;tie,0.839,An image of a very cute girl with face piercings.
+000000397133.jpg,dark1,dark,1,a woman in a kitchen,0.6154,0.3846,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.816,A man is in a kitchen making pizzas.
+000000238866.jpg,dark1,dark,1,a tray of dough doughs,0.3077,0.6923,,,donut,0.831,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,dark1,dark,1,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.965,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,dark1,dark,1,a bus is driving down a street in a city,0.5714,0.4286,bus,,bus;car;person,1.041,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,dark1,dark,1,a pole with a sign,0.5882,0.4118,,,,0.785,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,dark2,dark,2,a motorcycle is on display in a show room,0.6667,0.3333,motorcycle,,motorcycle;person,1.01,The shiny motorcycle has been put on display.
+000000516316.jpg,dark2,dark,2,the zebras are grazing,0.3077,0.6923,zebra,,bird;zebra,0.8,An antilope is eating grass in between two zebra.
+000000143931.jpg,dark2,dark,2,a bus with a sign on the side of it,0.8182,0.1818,bus,,bus;person,0.994,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,dark2,dark,2,a wall with a bunch of flowers,0.3571,0.6429,,,potted plant;vase,0.847,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,dark2,dark,2,a toy car,0.1667,0.8333,car,car,bird;cow;giraffe;person;potted plant,0.707,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,dark2,dark,2,a cat sitting on top of a suitcase,0.5556,0.4444,cat;suitcase,,book;cat;orange;suitcase,0.894,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,dark2,dark,2,two cats on a couch,0.375,0.625,cat;couch,,cat;couch;dog;orange,0.813,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,dark2,dark,2,a woman sitting on a ledge with pigeons,0.5185,0.4815,bird;person,,bird;handbag;person,1.068,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,dark2,dark,2,a bike parked on the sidewalk,0.5714,0.4286,bicycle,,bicycle;car;traffic light;truck,0.935,a blue bike parked on a side walk 
+000000562121.jpg,dark2,dark,2,a zebra running in the dirt,0.3529,0.6471,zebra,,zebra,0.912,Two zebras fighting in a cloud of dust
+000000403817.jpg,dark2,dark,2,a cat sitting on a desk next to a laptop,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,1.129,A cat sitting beside a laptop on a desk.
+000000104612.jpg,dark2,dark,2,a black plate with food,0.4615,0.5385,,,broccoli,0.766,A plate is filled with broccoli and noodles.
+000000308394.jpg,dark2,dark,2,a woman sitting on a train seat,0.6,0.4,person;train,,bench;handbag;person;train;umbrella,0.869,An older woman riding a train while sitting under it's window.
+000000336587.jpg,dark2,dark,2,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.077,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,dark2,dark,2,a man standing on a train platform,0.7059,0.2941,person;train,,backpack;handbag;person;suitcase;train,1.007,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,dark2,dark,2,a man riding a wave on a surfboard,0.5263,0.4737,person;surfboard,,person;surfboard,1.0,A surfer is riding a wave in light blue water.
+000000369370.jpg,dark2,dark,2,a sandwich with meat and vegetables on a plate,0.5882,0.4118,sandwich,,dining table;orange;sandwich,0.951,A sandwich on a plate served with garnish.
+000000206027.jpg,dark2,dark,2,a slice of pizza on a table with a drink,0.7,0.3,dining table;pizza,,bottle;dining table;pizza,1.042,A slice of pizza that is on top of a napkin.
+000000438862.jpg,dark2,dark,2,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.958,a group of adults playing soccer on a field
+000000109798.jpg,dark2,dark,2,a white plate with dont,0.375,0.625,,,dining table;donut,0.842,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,dark2,dark,2,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,0.987,People are walking and riding motorcycles on the street
+000000476258.jpg,dark2,dark,2,a man in a helmet,0.5714,0.4286,person,,person;skateboard,0.806,A person in a helmet is riding a skateboard.
+000000400573.jpg,dark2,dark,2,a man eating a donut,0.8333,0.1667,donut;person,,donut;person,0.873,A man biting into a doughnut with a sly look.
+000000228144.jpg,dark2,dark,2,a mirror on the wall,0.3077,0.6923,,,chair;dining table,0.789,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,dark2,dark,2,a child laying on a bed,0.5556,0.4444,bed;person,,bed;person,0.837,A picture of a young boy laying on top of a bed.
+000000349860.jpg,dark2,dark,2,a man on a skateboard,0.5714,0.4286,person;skateboard,,bench;car;person;skateboard,0.812,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,dark2,dark,2,a boy on a skateboard,0.7143,0.2857,person;skateboard,,bicycle;person;skateboard,0.824,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,dark2,dark,2,a man holding a chocolate covered dough,0.5556,0.4444,person,,cake;cup;donut;person,0.925,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,dark2,dark,2,a polar bear standing on a rock,0.5333,0.4667,bear,,bear;bird,0.85,a polar bear following a big winged bird
+000000331352.jpg,dark2,dark,2,a toilet with a lid,0.5333,0.4667,toilet,,sink;toilet,0.779,A small closed toilet in a cramped space.
+000000312421.jpg,dark2,dark,2,a black suitcase,0.3333,0.6667,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.684,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,dark2,dark,2,a messy bedroom with a bed and a chair,0.6667,0.3333,bed;chair,,bed;chair,0.94,A messy room with door and bed and chair.
+000000514508.jpg,dark2,dark,2,a woman in a white dress,0.375,0.625,person,,person;tv,0.857,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,dark2,dark,2,a tennis player is swinging at a ball,0.625,0.375,person;sports ball,,person;sports ball;tennis racket,0.941,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,dark2,dark,2,a white chair,0.4615,0.5385,chair,,book;chair;couch;tv,0.703,A fluffy white chair that faces away fro a television.
+000000270244.jpg,dark2,dark,2,a zebra standing in a field,0.8,0.2,zebra,,zebra,0.82,A zebra all by itself in the green forest.
+000000173383.jpg,dark2,dark,2,a white cake with blue ribbon,0.3846,0.6154,cake,,cake;cup;dining table;knife,0.882,A two layer cake sitting on top of a table.
+000000142092.jpg,dark2,dark,2,a pizza on a cutting board,0.625,0.375,pizza,,pizza,0.827,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,dark2,dark,2,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.043,A black and white image with a colored british flag umbrella
+000000382088.jpg,dark2,dark,2,a white horse standing in a pen,0.75,0.25,horse,,horse,0.96,A big and white horse in a dirt cage. 
+000000303818.jpg,dark2,dark,2,a bus is driving down a street with people,0.4,0.6,bus;person,,backpack;bus;car;handbag;person,1.115,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,dark2,dark,2,a person in a blue jacket snowboarding on a hill,0.3,0.7,person,,person;skis,1.579,A person is trying to ski down a snowy slope.
+000000329323.jpg,dark2,dark,2,a group of people standing around a boat,0.625,0.375,boat;person,boat,person,1.077,A group of people who are standing together.
+000000087038.jpg,dark2,dark,2,a man riding a skateboard on a street,0.5,0.5,person;skateboard,,bicycle;person;skateboard,0.965,A person on a skateboard and bike at a skate park.
+000000085329.jpg,dark2,dark,2,a woman with red hair,0.4615,0.5385,person,,person;tie,0.765,An image of a very cute girl with face piercings.
+000000397133.jpg,dark2,dark,2,a man in a kitchen preparing food,0.6667,0.3333,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.88,A man is in a kitchen making pizzas.
+000000238866.jpg,dark2,dark,2,a tray of dough doughs,0.3077,0.6923,,,donut,0.871,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,dark2,dark,2,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.953,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,dark2,dark,2,a bus is driving down a street in a city,0.5714,0.4286,bus,,bus;car;person,1.04,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,dark2,dark,2,a pole with a sign,0.5882,0.4118,,,,0.86,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,dark3,dark,3,a motorcycle is on display in a show room,0.6667,0.3333,motorcycle,,motorcycle;person,0.998,The shiny motorcycle has been put on display.
+000000516316.jpg,dark3,dark,3,the sky is dark,0.1538,0.8462,,,bird;zebra,0.793,An antilope is eating grass in between two zebra.
+000000143931.jpg,dark3,dark,3,a bus with a sign on the side of it,0.8182,0.1818,bus,,bus;person,1.033,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,dark3,dark,3,a door with a sign,0.5,0.5,,,potted plant;vase,0.831,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,dark3,dark,3,a toy car,0.1667,0.8333,car,car,bird;cow;giraffe;person;potted plant,0.75,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,dark3,dark,3,a cat sitting on top of a suitcase,0.5556,0.4444,cat;suitcase,,book;cat;orange;suitcase,0.971,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,dark3,dark,3,two cats sleeping on a couch,0.3529,0.6471,cat;couch,,cat;couch;dog;orange,0.786,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,dark3,dark,3,a woman sitting on a ledge,0.5714,0.4286,person,,bird;handbag;person,0.835,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,dark3,dark,3,a bicycle parked on the side of the road,0.4706,0.5294,bicycle,,bicycle;car;traffic light;truck,0.939,a blue bike parked on a side walk 
+000000562121.jpg,dark3,dark,3,a zebra running in the dirt,0.3529,0.6471,zebra,,zebra,0.854,Two zebras fighting in a cloud of dust
+000000403817.jpg,dark3,dark,3,a cat sitting on a desk next to a computer,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,1.024,A cat sitting beside a laptop on a desk.
+000000104612.jpg,dark3,dark,3,a black plate with a bowl of food on it,0.381,0.619,bowl,bowl,broccoli,1.049,A plate is filled with broccoli and noodles.
+000000308394.jpg,dark3,dark,3,a woman sitting on a bus,0.5263,0.4737,bus;person,bus,bench;handbag;person;train;umbrella,0.851,An older woman riding a train while sitting under it's window.
+000000336587.jpg,dark3,dark,3,a stop sign on a pole in front of a house,0.6,0.4,stop sign,,stop sign;truck,1.043,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,dark3,dark,3,a man standing on a train platform with a backpack,0.6,0.4,backpack;person;train,,backpack;handbag;person;suitcase;train,1.029,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,dark3,dark,3,a man riding a wave on a surfboard,0.5263,0.4737,person;surfboard,,person;surfboard,0.998,A surfer is riding a wave in light blue water.
+000000369370.jpg,dark3,dark,3,a table with plates of sandwiches and sandwiches,0.875,0.125,dining table;sandwich,,dining table;orange;sandwich,0.878,A sandwich on a plate served with garnish.
+000000206027.jpg,dark3,dark,3,a slice of pizza on a napkin,0.7778,0.2222,pizza,,bottle;dining table;pizza,0.848,A slice of pizza that is on top of a napkin.
+000000438862.jpg,dark3,dark,3,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.969,a group of adults playing soccer on a field
+000000109798.jpg,dark3,dark,3,a plate of donuts,0.4,0.6,donut,,dining table;donut,0.755,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,dark3,dark,3,a group of people riding motorcycles down a street,0.4444,0.5556,motorcycle;person,,bicycle;bird;car;motorcycle;person;truck,1.036,People are walking and riding motorcycles on the street
+000000476258.jpg,dark3,dark,3,a man in a helmet and a helmet on a skateboard,0.6,0.4,person;skateboard,,person;skateboard,1.24,A person in a helmet is riding a skateboard.
+000000400573.jpg,dark3,dark,3,a man eating a donut,0.8333,0.1667,donut;person,,donut;person,0.839,A man biting into a doughnut with a sly look.
+000000228144.jpg,dark3,dark,3,a mirror on the wall,0.3077,0.6923,,,chair;dining table,0.798,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,dark3,dark,3,a child laying on a bed,0.5556,0.4444,bed;person,,bed;person,0.826,A picture of a young boy laying on top of a bed.
+000000349860.jpg,dark3,dark,3,a man on a skateboard,0.5714,0.4286,person;skateboard,,bench;car;person;skateboard,0.845,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,dark3,dark,3,a boy on a skateboard,0.7143,0.2857,person;skateboard,,bicycle;person;skateboard,0.837,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,dark3,dark,3,a man holding a chocolate covered dont,0.5556,0.4444,person,,cake;cup;donut;person,0.914,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,dark3,dark,3,a polar bear standing on a rock,0.5333,0.4667,bear,,bear;bird,0.886,a polar bear following a big winged bird
+000000331352.jpg,dark3,dark,3,a white toilet with a wooden seat,0.5333,0.4667,toilet,,sink;toilet,0.844,A small closed toilet in a cramped space.
+000000312421.jpg,dark3,dark,3,a black suitcase,0.3333,0.6667,suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.709,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,dark3,dark,3,a messy living room with a messy bed,0.5882,0.4118,bed,,bed;chair,0.951,A messy room with door and bed and chair.
+000000514508.jpg,dark3,dark,3,a woman standing in front of a pink bus,0.3158,0.6842,bus;person,bus,person;tv,0.965,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,dark3,dark,3,a tennis player is serving the ball,0.5333,0.4667,person;sports ball,,person;sports ball;tennis racket,0.854,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,dark3,dark,3,a white chair,0.4615,0.5385,chair,,book;chair;couch;tv,0.679,A fluffy white chair that faces away fro a television.
+000000270244.jpg,dark3,dark,3,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.948,A zebra all by itself in the green forest.
+000000173383.jpg,dark3,dark,3,a white cake with blue and white decorations,0.4286,0.5714,cake,,cake;cup;dining table;knife,0.952,A two layer cake sitting on top of a table.
+000000142092.jpg,dark3,dark,3,a pizza on a cutting board,0.625,0.375,pizza,,pizza,0.851,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,dark3,dark,3,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.084,A black and white image with a colored british flag umbrella
+000000382088.jpg,dark3,dark,3,a white horse standing in a pen,0.75,0.25,horse,,horse,0.894,A big and white horse in a dirt cage. 
+000000303818.jpg,dark3,dark,3,a bus is driving down the street in a city,0.381,0.619,bus,,backpack;bus;car;handbag;person,0.986,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,dark3,dark,3,a person on a snowboard in the snow,0.5556,0.4444,person;snowboard,snowboard,person;skis,0.968,A person is trying to ski down a snowy slope.
+000000329323.jpg,dark3,dark,3,a group of people standing around a boat,0.625,0.375,boat;person,boat,person,0.933,A group of people who are standing together.
+000000087038.jpg,dark3,dark,3,a skateboarder is doing a trick on a ramp,0.381,0.619,person,,bicycle;person;skateboard,1.07,A person on a skateboard and bike at a skate park.
+000000085329.jpg,dark3,dark,3,a woman with red hair and a white shirt,0.381,0.619,person,,person;tie,0.97,An image of a very cute girl with face piercings.
+000000397133.jpg,dark3,dark,3,a woman standing in a kitchen preparing food,0.5882,0.4118,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.926,A man is in a kitchen making pizzas.
+000000238866.jpg,dark3,dark,3,a tray of doughs,0.3333,0.6667,,,donut,0.783,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,dark3,dark,3,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.965,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,dark3,dark,3,a bus is driving down a street in a city,0.5714,0.4286,bus,,bus;car;person,1.031,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,dark3,dark,3,a pole with a sign on it,0.6316,0.3684,,,,0.908,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,jpeg1,jpeg,1,a motorcycle on display,0.6154,0.3846,motorcycle,,motorcycle;person,0.827,The shiny motorcycle has been put on display.
+000000516316.jpg,jpeg1,jpeg,1,zebras and zebras grazing in the savannah,0.625,0.375,zebra,,bird;zebra,0.925,An antilope is eating grass in between two zebra.
+000000143931.jpg,jpeg1,jpeg,1,a blue bus with a star on the side,0.6667,0.3333,bus,,bus;person,0.956,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,jpeg1,jpeg,1,a door in a building with a sign on it,0.381,0.619,,,potted plant;vase,0.993,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,jpeg1,jpeg,1,a toy car,0.1667,0.8333,car,car,bird;cow;giraffe;person;potted plant,0.717,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,jpeg1,jpeg,1,a cat sitting on a suitcase,0.625,0.375,cat;suitcase,,book;cat;orange;suitcase,0.901,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,jpeg1,jpeg,1,two dogs and a cat sleeping on a couch,0.6,0.4,cat;couch;dog,,cat;couch;dog;orange,0.969,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,jpeg1,jpeg,1,a woman sitting on the ground with pigeons,0.5263,0.4737,bird;person,,bird;handbag;person,0.903,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,jpeg1,jpeg,1,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.941,a blue bike parked on a side walk 
+000000562121.jpg,jpeg1,jpeg,1,a zebra running across a dirt road,0.3333,0.6667,zebra,,zebra,0.875,Two zebras fighting in a cloud of dust
+000000403817.jpg,jpeg1,jpeg,1,a cat sitting on a desk,0.8,0.2,cat;dining table,,cat;dining table;laptop;tv,0.858,A cat sitting beside a laptop on a desk.
+000000104612.jpg,jpeg1,jpeg,1,a black plate with food,0.4615,0.5385,,,broccoli,0.78,A plate is filled with broccoli and noodles.
+000000308394.jpg,jpeg1,jpeg,1,a woman sitting on a train seat,0.6,0.4,person;train,,bench;handbag;person;train;umbrella,0.869,An older woman riding a train while sitting under it's window.
+000000336587.jpg,jpeg1,jpeg,1,a stop sign on a pole,0.8,0.2,stop sign,,stop sign;truck,0.868,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,jpeg1,jpeg,1,a man standing on a train platform with a bunch of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.131,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,jpeg1,jpeg,1,a man riding a surfboard on a wave,0.4444,0.5556,person;surfboard,,person;surfboard,0.951,A surfer is riding a wave in light blue water.
+000000369370.jpg,jpeg1,jpeg,1,a plate of food with sandwiches and vegetables,0.5,0.5,sandwich,,dining table;orange;sandwich,0.928,A sandwich on a plate served with garnish.
+000000206027.jpg,jpeg1,jpeg,1,a pizza on a table with a drink and a piece of pizza,0.4348,0.5652,dining table;pizza,,bottle;dining table;pizza,1.12,A slice of pizza that is on top of a napkin.
+000000438862.jpg,jpeg1,jpeg,1,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.962,a group of adults playing soccer on a field
+000000109798.jpg,jpeg1,jpeg,1,three donuts on a plate,0.5714,0.4286,donut,,dining table;donut,0.897,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,jpeg1,jpeg,1,a group of motorcycles parked on a street,0.5556,0.4444,motorcycle,,bicycle;bird;car;motorcycle;person;truck,0.968,People are walking and riding motorcycles on the street
+000000476258.jpg,jpeg1,jpeg,1,a man in a black and yellow outfit,0.3529,0.6471,person,,person;skateboard,0.922,A person in a helmet is riding a skateboard.
+000000400573.jpg,jpeg1,jpeg,1,a man eating a dont,0.6667,0.3333,person,,donut;person,0.875,A man biting into a doughnut with a sly look.
+000000228144.jpg,jpeg1,jpeg,1,a black and white photo of a chair and a mirror,0.4211,0.5789,chair,,chair;dining table,1.105,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,jpeg1,jpeg,1,a child is sleeping in a bed with a blue curtain,0.4,0.6,bed;person,,bed;person,1.071,A picture of a young boy laying on top of a bed.
+000000349860.jpg,jpeg1,jpeg,1,a man on a skateboard,0.5714,0.4286,person;skateboard,,bench;car;person;skateboard,0.818,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,jpeg1,jpeg,1,a young boy is skateboarding on a ramp,0.7059,0.2941,person,,bicycle;person;skateboard,0.957,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,jpeg1,jpeg,1,a man holding a glass of beer with a skull on it,0.56,0.44,person,,cake;cup;donut;person,1.059,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,jpeg1,jpeg,1,a polar bear and a bird are in the water,0.6,0.4,bear;bird,,bear;bird,0.965,a polar bear following a big winged bird
+000000331352.jpg,jpeg1,jpeg,1,a toilet with a green seat and a white toilet,0.4444,0.5556,toilet,,sink;toilet,0.963,A small closed toilet in a cramped space.
+000000312421.jpg,jpeg1,jpeg,1,a man sitting at a table with a suitcase,0.3529,0.6471,dining table;person;suitcase,,dining table;motorcycle;person;suitcase;umbrella,0.956,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,jpeg1,jpeg,1,a messy living room with a messy bed and a messy desk,0.5714,0.4286,bed;dining table,dining table,bed;chair,1.063,A messy room with door and bed and chair.
+000000514508.jpg,jpeg1,jpeg,1,a woman in a white coat,0.375,0.625,person,,person;tv,0.836,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,jpeg1,jpeg,1,a tennis player is hitting the ball,0.6667,0.3333,person;sports ball,,person;sports ball;tennis racket,0.852,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,jpeg1,jpeg,1,a white chair,0.4615,0.5385,chair,,book;chair;couch;tv,0.7,A fluffy white chair that faces away fro a television.
+000000270244.jpg,jpeg1,jpeg,1,a zebra standing in a grassy field,0.8235,0.1765,zebra,,zebra,0.885,A zebra all by itself in the green forest.
+000000173383.jpg,jpeg1,jpeg,1,a wedding cake with blue ribbons and candles,0.4286,0.5714,cake,,cake;cup;dining table;knife,0.919,A two layer cake sitting on top of a table.
+000000142092.jpg,jpeg1,jpeg,1,a pizza with cheese and vegetables on a wooden board,0.7,0.3,pizza,,pizza,0.975,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,jpeg1,jpeg,1,a group of people walking down a street holding umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.043,A black and white image with a colored british flag umbrella
+000000382088.jpg,jpeg1,jpeg,1,a white horse standing in a pen,0.75,0.25,horse,,horse,0.91,A big and white horse in a dirt cage. 
+000000303818.jpg,jpeg1,jpeg,1,a bus is stopped at a bus stop,0.3158,0.6842,bus,,backpack;bus;car;handbag;person,0.952,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,jpeg1,jpeg,1,a person on a snowboard in the snow,0.5556,0.4444,person;snowboard,snowboard,person;skis,0.963,A person is trying to ski down a snowy slope.
+000000329323.jpg,jpeg1,jpeg,1,people are gathered around a man in a boat,0.3333,0.6667,boat;person,boat,person,0.975,A group of people who are standing together.
+000000087038.jpg,jpeg1,jpeg,1,a skate park with graffiti on the walls,0.3333,0.6667,,,bicycle;person;skateboard,0.903,A person on a skateboard and bike at a skate park.
+000000085329.jpg,jpeg1,jpeg,1,a woman with red hair and piercings,0.5333,0.4667,person,,person;tie,0.915,An image of a very cute girl with face piercings.
+000000397133.jpg,jpeg1,jpeg,1,a man in a kitchen,0.7692,0.2308,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.793,A man is in a kitchen making pizzas.
+000000238866.jpg,jpeg1,jpeg,1,a black and white photo of doughs on a baking rack,0.6364,0.3636,,,donut,1.09,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,jpeg1,jpeg,1,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.924,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,jpeg1,jpeg,1,a bus is driving down the road in a city,0.4762,0.5238,bus,,bus;car;person,0.96,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,jpeg1,jpeg,1,a pole with a sign,0.5882,0.4118,,,,0.816,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,jpeg2,jpeg,2,a motorcycle is on display at a show,0.8235,0.1765,motorcycle,,motorcycle;person,0.961,The shiny motorcycle has been put on display.
+000000516316.jpg,jpeg2,jpeg,2,a group of zebras grazing in a field,0.3529,0.6471,zebra,,bird;zebra,0.965,An antilope is eating grass in between two zebra.
+000000143931.jpg,jpeg2,jpeg,2,"a truck with the words, ' we are proud ' painted on it",0.381,0.619,truck,truck,bus;person,1.167,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,jpeg2,jpeg,2,"a man walks past a wall with a plaque on it in the old town of chana, syria",0.3077,0.6923,person,person,potted plant;vase,1.42,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,jpeg2,jpeg,2,a toy car with a gi and a gi on the front,0.2857,0.7143,car,car,bird;cow;giraffe;person;potted plant,1.083,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,jpeg2,jpeg,2,a cat laying in a bag on a table,0.5263,0.4737,cat;dining table,dining table,book;cat;orange;suitcase,0.915,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,jpeg2,jpeg,2,a dog sleeping on a couch with a blanket,0.5,0.5,couch;dog,,cat;couch;dog;orange,0.916,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,jpeg2,jpeg,2,a woman sitting on the ground with pigeons in front of the eiffiffiffiffiffiffiffiffiffiffiffiffiffiffiff,0.5833,0.4167,bird;person,,bird;handbag;person,1.78,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,jpeg2,jpeg,2,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.95,a blue bike parked on a side walk 
+000000562121.jpg,jpeg2,jpeg,2,a zebra running across a dirt road,0.3333,0.6667,zebra,,zebra,0.856,Two zebras fighting in a cloud of dust
+000000403817.jpg,jpeg2,jpeg,2,a cat sitting on a desk next to a computer,0.6316,0.3684,cat;dining table;laptop,,cat;dining table;laptop;tv,0.967,A cat sitting beside a laptop on a desk.
+000000104612.jpg,jpeg2,jpeg,2,a black plate with noodles and brocco,0.5333,0.4667,,,broccoli,0.928,A plate is filled with broccoli and noodles.
+000000308394.jpg,jpeg2,jpeg,2,a person sitting on a train seat,0.5,0.5,person;train,,bench;handbag;person;train;umbrella,0.915,An older woman riding a train while sitting under it's window.
+000000336587.jpg,jpeg2,jpeg,2,a stop sign on a pole,0.8,0.2,stop sign,,stop sign;truck,0.854,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,jpeg2,jpeg,2,a man standing on a train platform with a bag of luggage,0.6667,0.3333,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.099,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,jpeg2,jpeg,2,a man riding a wave on a surfboard,0.5263,0.4737,person;surfboard,,person;surfboard,0.948,A surfer is riding a wave in light blue water.
+000000369370.jpg,jpeg2,jpeg,2,a plate of sandwiches and sandwiches on a table,0.4706,0.5294,dining table;sandwich,,dining table;orange;sandwich,0.951,A sandwich on a plate served with garnish.
+000000206027.jpg,jpeg2,jpeg,2,a pizza on a table with a drink,0.5556,0.4444,dining table;pizza,,bottle;dining table;pizza,0.902,A slice of pizza that is on top of a napkin.
+000000438862.jpg,jpeg2,jpeg,2,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,0.977,a group of adults playing soccer on a field
+000000109798.jpg,jpeg2,jpeg,2,a plate of donuts with a bottle of wine in the background,0.3478,0.6522,bottle;donut,bottle,dining table;donut,1.24,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,jpeg2,jpeg,2,a street scene in the city of dhaka,0.2222,0.7778,,,bicycle;bird;car;motorcycle;person;truck,0.983,People are walking and riding motorcycles on the street
+000000476258.jpg,jpeg2,jpeg,2,a man in a helmet and goggles riding a skateboard,0.7368,0.2632,person;skateboard,,person;skateboard,1.117,A person in a helmet is riding a skateboard.
+000000400573.jpg,jpeg2,jpeg,2,a man eating a chocolate covered dont,0.5714,0.4286,person,,donut;person,0.891,A man biting into a doughnut with a sly look.
+000000228144.jpg,jpeg2,jpeg,2,a black and white photo of a room with a mirror,0.5263,0.4737,,,chair;dining table,1.007,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,jpeg2,jpeg,2,a bed with a pink and white floral comforter,0.3,0.7,bed,,bed;person,0.993,A picture of a young boy laying on top of a bed.
+000000349860.jpg,jpeg2,jpeg,2,a man on a skateboard doing a trick,0.5556,0.4444,person;skateboard,,bench;car;person;skateboard,0.989,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,jpeg2,jpeg,2,a young boy is skateboarding on a ramp,0.7059,0.2941,person,,bicycle;person;skateboard,0.938,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,jpeg2,jpeg,2,a man holding a glass of beer with a white star on it,0.5385,0.4615,person,,cake;cup;donut;person,1.114,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,jpeg2,jpeg,2,a polar bear and a deer at the zoo,0.5263,0.4737,bear,,bear;bird,0.915,a polar bear following a big winged bird
+000000331352.jpg,jpeg2,jpeg,2,a toilet with a seat and a seat,0.5,0.5,toilet,,sink;toilet,0.919,A small closed toilet in a cramped space.
+000000312421.jpg,jpeg2,jpeg,2,a man sitting at a table with a suitcase,0.3529,0.6471,dining table;person;suitcase,,dining table;motorcycle;person;suitcase;umbrella,1.023,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,jpeg2,jpeg,2,a room with a bed and a couch,0.5882,0.4118,bed;couch,couch,bed;chair,0.931,A messy room with door and bed and chair.
+000000514508.jpg,jpeg2,jpeg,2,a woman is standing in front of a pink bus,0.3,0.7,bus;person,bus,person;tv,0.979,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,jpeg2,jpeg,2,a tennis player is hitting the ball,0.6667,0.3333,person;sports ball,,person;sports ball;tennis racket,0.912,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,jpeg2,jpeg,2,a white chair,0.4615,0.5385,chair,,book;chair;couch;tv,0.697,A fluffy white chair that faces away fro a television.
+000000270244.jpg,jpeg2,jpeg,2,a zebra standing in a field of tall grass,0.8889,0.1111,zebra,,zebra,0.955,A zebra all by itself in the green forest.
+000000173383.jpg,jpeg2,jpeg,2,a wedding cake with blue and white decorations,0.3571,0.6429,cake,,cake;cup;dining table;knife,0.899,A two layer cake sitting on top of a table.
+000000142092.jpg,jpeg2,jpeg,2,a pizza with a pizza cutter on it,0.5882,0.4118,pizza,,pizza,0.917,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,jpeg2,jpeg,2,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.046,A black and white image with a colored british flag umbrella
+000000382088.jpg,jpeg2,jpeg,2,a white horse standing in a pen,0.75,0.25,horse,,horse,0.852,A big and white horse in a dirt cage. 
+000000303818.jpg,jpeg2,jpeg,2,a bus is driving down the street in the city,0.3333,0.6667,bus,,backpack;bus;car;handbag;person,0.992,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,jpeg2,jpeg,2,a person on skis in the snow,0.7059,0.2941,person;skis,,person;skis,0.897,A person is trying to ski down a snowy slope.
+000000329323.jpg,jpeg2,jpeg,2,a group of people standing around a man in a white shirt,0.5,0.5,person,,person,1.066,A group of people who are standing together.
+000000087038.jpg,jpeg2,jpeg,2,a skateboarder rides his board in the street in front of a graffiti wall,0.3333,0.6667,person,,bicycle;person;skateboard,1.267,A person on a skateboard and bike at a skate park.
+000000085329.jpg,jpeg2,jpeg,2,a woman with a piercing on her nose,0.4,0.6,person,,person;tie,0.923,An image of a very cute girl with face piercings.
+000000397133.jpg,jpeg2,jpeg,2,a man in a kitchen preparing food,0.6667,0.3333,person,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,0.883,A man is in a kitchen making pizzas.
+000000238866.jpg,jpeg2,jpeg,2,a black and white photo of doughs on a rack,0.6667,0.3333,,,donut,1.014,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,jpeg2,jpeg,2,a woman sitting at a desk with a computer,0.7,0.3,dining table;laptop;person,,book;chair;dining table;keyboard;laptop;person;tv,0.929,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,jpeg2,jpeg,2,a bus travels down a highway in the city,0.4,0.6,bus,,bus;car;person,0.955,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,jpeg2,jpeg,2,a pole with a sign,0.5882,0.4118,,,,0.802,A large wooden pole with a green street sign hanging from it.
+000000480985.jpg,jpeg3,jpeg,3,a motorcycle on display at the motorcycle show,0.7059,0.2941,motorcycle,,motorcycle;person,0.922,The shiny motorcycle has been put on display.
+000000516316.jpg,jpeg3,jpeg,3,a herd of zebras grazs in the ser ser,0.3333,0.6667,zebra,,bird;zebra,1.047,An antilope is eating grass in between two zebra.
+000000143931.jpg,jpeg3,jpeg,3,a truck parked in front of a building,0.4706,0.5294,truck,truck,bus;person,0.909,A political candidate advertisement on the side of a coach bus.
+000000502136.jpg,jpeg3,jpeg,3,a wall with a bunch of old books,0.4444,0.5556,book,book,potted plant;vase,0.894,"A building wall and pair of doors that are open, along with vases of flowers on the outside of the building."
+000000289393.jpg,jpeg3,jpeg,3,a dog and a cat are standing in front of a couch,0.3333,0.6667,cat;couch;dog,cat;couch;dog,bird;cow;giraffe;person;potted plant,1.079,Set of toy animals sitting in front of a red wooden wagon.
+000000443303.jpg,jpeg3,jpeg,3,a cat is laying on a black pillow,0.5556,0.4444,cat,,book;cat;orange;suitcase,0.937,A cat laying on clothes that are in a suitcase. 
+000000219578.jpg,jpeg3,jpeg,3,a group of dogs in a room,0.2222,0.7778,dog,,cat;couch;dog;orange,0.87,A dog and cat lying  together on an orange couch. 
+000000456496.jpg,jpeg3,jpeg,3,a woman sitting on the ground in front of the eiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiffiff,0.6364,0.3636,person,,bird;handbag;person,1.818,A woman sitting in front of the Eiffel tower near pigeons.
+000000174482.jpg,jpeg3,jpeg,3,a bicycle parked on the side of a street,0.5263,0.4737,bicycle,,bicycle;car;traffic light;truck,0.959,a blue bike parked on a side walk 
+000000562121.jpg,jpeg3,jpeg,3,a zebra running across the plains,0.1429,0.8571,zebra,,zebra,0.855,Two zebras fighting in a cloud of dust
+000000403817.jpg,jpeg3,jpeg,3,a cat sitting on a couch in front of a computer,0.5185,0.4815,cat;couch;laptop,couch,cat;dining table;laptop;tv,1.057,A cat sitting beside a laptop on a desk.
+000000104612.jpg,jpeg3,jpeg,3,a black plate topped with noodles and brocco,0.5,0.5,,,broccoli,1.072,A plate is filled with broccoli and noodles.
+000000308394.jpg,jpeg3,jpeg,3,a man sits in the back of a bus,0.24,0.76,bus;person,bus,bench;handbag;person;train;umbrella,1.381,An older woman riding a train while sitting under it's window.
+000000336587.jpg,jpeg3,jpeg,3,a stop sign on a street corner,0.6316,0.3684,stop sign,,stop sign;truck,1.324,a stop sign sittin on a pole that is somewhat broken 
+000000356427.jpg,jpeg3,jpeg,3,a man standing on a train platform with luggage,0.6316,0.3684,person;suitcase;train,,backpack;handbag;person;suitcase;train,1.016,A man standing next to train tracks with bags of luggage.
+000000063154.jpg,jpeg3,jpeg,3,"a surfer catches a wave in the surf park in the town of port de al, on the island of",0.3333,0.6667,person,,person;surfboard,1.58,A surfer is riding a wave in light blue water.
+000000369370.jpg,jpeg3,jpeg,3,a group of people are gathered around a fire,0.2353,0.7647,person,person,dining table;orange;sandwich,1.266,A sandwich on a plate served with garnish.
+000000206027.jpg,jpeg3,jpeg,3,a table with a plate of food and a glass of beer,0.3478,0.6522,dining table,,bottle;dining table;pizza,1.58,A slice of pizza that is on top of a napkin.
+000000438862.jpg,jpeg3,jpeg,3,a group of men playing soccer on a field,0.8889,0.1111,person,,bench;orange;person;sports ball,1.448,a group of adults playing soccer on a field
+000000109798.jpg,jpeg3,jpeg,3,a plate of donuts with a cup of coffee,0.3333,0.6667,cup;donut,cup,dining table;donut,1.49,three different donuts one is pink one is brown and one has white sprinkles
+000000296649.jpg,jpeg3,jpeg,3,a street scene in the city of hanoi,0.2222,0.7778,,,bicycle;bird;car;motorcycle;person;truck,1.37,People are walking and riding motorcycles on the street
+000000476258.jpg,jpeg3,jpeg,3,a man in a yellow jacket and black pants is skateboarding on a wooden floor,0.5,0.5,person,,person;skateboard,1.777,A person in a helmet is riding a skateboard.
+000000400573.jpg,jpeg3,jpeg,3,a man eating a piece of chocolate,0.5714,0.4286,person,,donut;person,1.381,A man biting into a doughnut with a sly look.
+000000228144.jpg,jpeg3,jpeg,3,a black and white photo of a room with a mirror,0.5263,0.4737,,,chair;dining table,1.517,"A chair sitting in the middle of the room, in a black and white photo."
+000000199551.jpg,jpeg3,jpeg,3,a man standing on top of a snow covered mountain,0.4545,0.5455,person,,bed;person,1.461,A picture of a young boy laying on top of a bed.
+000000349860.jpg,jpeg3,jpeg,3,a man jumping over a sand dune,0.375,0.625,person,,bench;car;person;skateboard,1.319,A BOY WITH A BLUE SHIRT AND JEAN PANTS DOING A TRICK WITH HIS SKATEBOARD
+000000448365.jpg,jpeg3,jpeg,3,"a skateboarder rides his board at the skate park in the bronx neighborhood of brooklyn, new york, new york, tuesday, july 6",0.0667,0.9333,person,,bicycle;person;skateboard,2.45,"Youngster on a skateboard, trying simple tip up stunt."
+000000502737.jpg,jpeg3,jpeg,3,a person holding a small dog in their hands,0.4706,0.5294,dog;person,dog,cake;cup;donut;person,1.416,A person holding up a chocolate doughnut with a face drawn on it.
+000000572517.jpg,jpeg3,jpeg,3,polar bear and cub,0.4286,0.5714,bear,,bear;bird,1.155,a polar bear following a big winged bird
+000000331352.jpg,jpeg3,jpeg,3,the toilet seat is made from a piece of wood,0.2222,0.7778,toilet,,sink;toilet,1.477,A small closed toilet in a cramped space.
+000000312421.jpg,jpeg3,jpeg,3,a man sitting at a table with a suitcase,0.3529,0.6471,dining table;person;suitcase,,dining table;motorcycle;person;suitcase;umbrella,1.379,Several middle eastern looking stickers decorate a black briefcase.
+000000039956.jpg,jpeg3,jpeg,3,a man sits in his room in the house where he was staying,0.2609,0.7391,person,person,bed;chair,1.628,A messy room with door and bed and chair.
+000000514508.jpg,jpeg3,jpeg,3,a woman is seen in the window of a bus,0.3,0.7,bus;person,bus,person;tv,1.451,A man in bowler hat and lab coat by people in a tv frame.
+000000078915.jpg,jpeg3,jpeg,3,a tennis player is hitting the ball,0.6667,0.3333,person;sports ball,,person;sports ball;tennis racket,1.307,A tennis player hits a high ball in front of an audience. 
+000000491497.jpg,jpeg3,jpeg,3,a green dresser,0.1538,0.8462,,,book;chair;couch;tv,1.086,A fluffy white chair that faces away fro a television.
+000000270244.jpg,jpeg3,jpeg,3,a zebra in the dark,0.5714,0.4286,zebra,,zebra,1.197,A zebra all by itself in the green forest.
+000000173383.jpg,jpeg3,jpeg,3,"a room with a bed, a chair and a lamp",0.2667,0.7333,bed;chair,bed;chair,cake;cup;dining table;knife,1.521,A two layer cake sitting on top of a table.
+000000142092.jpg,jpeg3,jpeg,3,a person holding a piece of chocolate,0.25,0.75,person,person,pizza,1.336,A pizza with vegetables and cheese resting on a board.
+000000233771.jpg,jpeg3,jpeg,3,a group of people walking down a street with umbrellas,0.5714,0.4286,person;umbrella,,bus;clock;handbag;person;umbrella,1.558,A black and white image with a colored british flag umbrella
+000000382088.jpg,jpeg3,jpeg,3,a white horse standing on top of a tennis court,0.8,0.2,horse,,horse,1.496,A big and white horse in a dirt cage. 
+000000303818.jpg,jpeg3,jpeg,3,a street in the city of quit,0.2667,0.7333,,,backpack;bus;car;handbag;person,1.25,A bus traveling down a curvy road behind a black car.
+000000080671.jpg,jpeg3,jpeg,3,a person on skis in the snow,0.7059,0.2941,person;skis,,person;skis,1.308,A person is trying to ski down a snowy slope.
+000000329323.jpg,jpeg3,jpeg,3,a crowd of people gather in a field,0.5263,0.4737,person,,person,1.316,A group of people who are standing together.
+000000087038.jpg,jpeg3,jpeg,3,a man skates on a street in the city,0.4762,0.5238,person,,bicycle;person;skateboard,1.419,A person on a skateboard and bike at a skate park.
+000000085329.jpg,jpeg3,jpeg,3,a black and white photo of a woman with long hair,0.4762,0.5238,person,,person;tie,1.479,An image of a very cute girl with face piercings.
+000000397133.jpg,jpeg3,jpeg,3,the kitchen at the restaurant,0.2857,0.7143,,,bottle;bowl;broccoli;carrot;cup;dining table;knife;oven;person;pizza;sink;spoon,1.172,A man is in a kitchen making pizzas.
+000000238866.jpg,jpeg3,jpeg,3,a woman is cooking doughs on a grill,0.375,0.625,person,person,donut,1.399,tHERE ARE MANY DONUTS LAYED TO DRY ON A GRILL
+000000386912.jpg,jpeg3,jpeg,3,a woman sitting at a desk in an office,0.7368,0.2632,dining table;person,,book;chair;dining table;keyboard;laptop;person;tv,1.4,a person sitting at a desk with a keyboard and monitor 
+000000460347.jpg,jpeg3,jpeg,3,a view of the new bridge over the i 95 in downtown,0.129,0.871,,,bus;car;person,1.555,A bus traveling on a freeway next to other traffic.
+000000058636.jpg,jpeg3,jpeg,3,a sign on a pole in the middle of a city,0.3,0.7,,,,1.54,A large wooden pole with a green street sign hanging from it.
+ood_med_000.png,xray,xray,0,a blur of a person walking down a street,,,,,,,
+ood_med_001.png,xray,xray,0,a blur of a car driving down a street,,,,,,,
+ood_med_002.png,xray,xray,0,a black and white photo of a man ' s lungs,,,,,,,
+ood_med_003.png,xray,xray,0,a black and white photo of a person walking down a street,,,,,,,
+ood_med_004.png,xray,xray,0,a blur of a person walking down a street,,,,,,,
+ood_med_005.png,xray,xray,0,a blur effect effect effect effect effect effect effect effect effect effect effect effect effect effect effect effect effect effect effect,,,,,,,
+ood_med_006.png,xray,xray,0,a blurry image of a person walking down a street,,,,,,,
+ood_med_007.png,xray,xray,0,a black and white photo of a man with a beard,,,,,,,
+ood_med_008.png,xray,xray,0,a blur of a building in the distance,,,,,,,
+ood_med_009.png,xray,xray,0,a black and white photo of a car,,,,,,,

@@ -1,66 +1,92 @@
+"""Stage 1 of the quality gate: the data check (CLIP embeddings + MMD test). Gate version 2.
+
+Two modes, chosen by the environment variable GATE_SCENARIO (or --new-images DIR):
+
+  self-test (GATE_SCENARIO = normal or broken_preprocessing)
+      Reference = first 50 COCO photos (golden set images). Checks that 50 other COCO photos pass
+      and that 50 chest X-rays are flagged. Any other outcome means the detector does not work.
+
+  new data (GATE_SCENARIO = new_xray_batch, or --new-images DIR)
+      Reference = first 50 COCO photos. The new batch is tested; if drift is found the release
+      stops before any caption is written (exit code 1).
+"""
+import argparse
+import json
 import os
 import sys
-import numpy as np
+
 from alibi_detect.cd import MMDDrift
+from db_connector import log_run
 from feature_extractor import SemanticFeatureExtractor
 
-DATA_DIR = os.path.join(os.path.dirname(__file__), "data")
+HERE = os.path.dirname(__file__)
+DATA_DIR = os.path.join(HERE, "data")
 COCO_DIR = os.path.join(DATA_DIR, "coco_val100")
 OOD_DIR = os.path.join(DATA_DIR, "ood_medmnist100")
+STATE_FILE = os.path.join(HERE, "gate_output", "drift_result.json")
+MODEL_VERSION = "blip-image-captioning-base-production"
+ALPHA = 0.05
+SAMPLE_SIZE = 50
 
-def run_production_drift_detection(sample_size=50):
+
+def save_state(**kw):
+    os.makedirs(os.path.dirname(STATE_FILE), exist_ok=True)
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
+        json.dump(kw, f, indent=2)
+
+
+def test_batch(cd, emb, label):
+    pred = cd.predict(emb)["data"]
+    drift, p = bool(pred["is_drift"]), float(pred["p_val"])
+    p_txt = "< 0.01" if p == 0 else f"= {p:.2f}"   # 100 permutations: p is known to about 0.01
+    print(f"{label:<28} drift = {drift} (p {p_txt})")
+    return drift, p
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--new-images", help="folder with a sample of new images to check (new data mode)")
+    args = ap.parse_args()
+    scenario = os.environ.get("GATE_SCENARIO", "normal")
+    new_dir = args.new_images or (OOD_DIR if scenario == "new_xray_batch" else None)
+
     print("=" * 60)
-    print("TSK-503: Evaluating Covariate Shift via CLIP Embeddings & MMD")
+    print("STAGE 1: data check (CLIP ViT-B/32 embeddings + MMD test, alpha = 0.05)")
+    print(f"Scenario: {scenario} | mode: {'new data' if new_dir else 'self-test'}")
     print("=" * 60)
 
     extractor = SemanticFeatureExtractor()
-
-    # 1. Extract all COCO embeddings in one pass (100 images)
-    print(f"\n[1/3] Extracting COCO Embeddings (Total N={sample_size * 2})...")
-    coco_embeddings = extractor.extract_features(COCO_DIR, max_samples=sample_size * 2)
-    if len(coco_embeddings) < sample_size * 2:
-        print(f"ERROR: Expected {sample_size * 2} images in data/coco_val100, found {len(coco_embeddings)}")
+    coco = extractor.extract_features(COCO_DIR, max_samples=SAMPLE_SIZE * 2)
+    if len(coco) < SAMPLE_SIZE * 2:
+        print(f"ERROR: expected {SAMPLE_SIZE * 2} images in {COCO_DIR}, found {len(coco)}")
         sys.exit(1)
+    reference = coco[:SAMPLE_SIZE]
+    cd = MMDDrift(reference, backend="pytorch", p_val=ALPHA)
 
-    # Split into Baseline Reference (50) and Clean In-Distribution Traffic (50)
-    baseline_embeddings = coco_embeddings[:sample_size]
-    clean_test_embeddings = coco_embeddings[sample_size:sample_size * 2]
+    if new_dir:
+        new = extractor.extract_features(new_dir, max_samples=SAMPLE_SIZE)
+        drift, p = test_batch(cd, new, f"New batch ({os.path.basename(new_dir)})")
+        save_state(mode="new data", new_images=new_dir, drift=drift, p_value=p)
+        if drift:
+            log_run(MODEL_VERSION, scenario, "BLOCKED_DRIFT", mmd_p_value=p)
+            print("\n🚨 RELEASE BLOCKED: the new images differ from the images the model was tested on.")
+            print("   Next step: caption a small sample of the new images by hand and test the model on them.")
+            sys.exit(1)
+        print("\n✅ DATA CHECK PASSED: the new images are like the tested images.")
+        sys.exit(0)
 
-    # 2. Initialize MMD Drift Detector with Gaussian Kernel
-    print("\n[2/3] Initializing Alibi-Detect MMD Detector (backend=pytorch, p_val=0.05)...")
-    cd = MMDDrift(baseline_embeddings, backend="pytorch", p_val=0.05)
+    drift_clean, p_clean = test_batch(cd, coco[SAMPLE_SIZE:SAMPLE_SIZE * 2], "Clean COCO batch")
+    xray = extractor.extract_features(OOD_DIR, max_samples=SAMPLE_SIZE)
+    drift_xray, p_xray = test_batch(cd, xray, "Chest X-ray batch")
+    save_state(mode="self-test", drift_clean=drift_clean, p_value=p_clean, drift_xray=drift_xray, p_xray=p_xray)
 
-    # 3. Test In-Distribution Traffic (Clean COCO Images)
-    print("Evaluating In-Distribution Traffic (Clean COCO)...")
-    preds_clean = cd.predict(clean_test_embeddings)
-    is_drift_clean = bool(preds_clean["data"]["is_drift"])
-    p_val_clean = float(preds_clean["data"]["p_val"])
-    print(f"Clean Traffic Result -> Drift Detected: {is_drift_clean} | P-value: {p_val_clean:.4f}")
+    if not drift_clean and drift_xray:
+        print("\n✅ DATA CHECK VERIFIED: clean data accepted, X-ray shift intercepted.")
+        sys.exit(0)
+    log_run(MODEL_VERSION, scenario, "DETECTOR_FAILED", mmd_p_value=p_clean)
+    print("\n🚨 QUALITY GATE FAILED: the drift detector did not pass its self-test.")
+    sys.exit(1)
 
-    # 4. Test Out-of-Distribution Traffic (MedMNIST X-rays)
-    print(f"\n[3/3] Testing Out-of-Distribution Traffic (MedMNIST X-rays N={sample_size})...")
-    ood_embeddings = extractor.extract_features(OOD_DIR, max_samples=sample_size)
-    
-    preds_ood = cd.predict(ood_embeddings)
-    is_drift_ood = bool(preds_ood["data"]["is_drift"])
-    p_val_ood = float(preds_ood["data"]["p_val"])
-    print(f"OOD Traffic Result   -> Drift Detected: {is_drift_ood} | P-value: {p_val_ood:.4f}")
-
-    print("\n" + "=" * 60)
-    print("Summary of Statistical Test:")
-    print(f"  Clean COCO Traffic:  Drift = {is_drift_clean} (p = {p_val_clean:.4f})")
-    print(f"  OOD MedMNIST Shift: Drift = {is_drift_ood} (p = {p_val_ood:.4f})")
-    print("=" * 60)
-
-    return is_drift_clean, is_drift_ood
 
 if __name__ == "__main__":
-    is_drift_clean, is_drift_ood = run_production_drift_detection(sample_size=50)
-
-    # Quality Gate criteria: Clean traffic passes (no drift), OOD traffic is flagged (drift)
-    if not is_drift_clean and is_drift_ood:
-        print("\n✅ DRIFT QUALITY GATE VERIFIED: Clean data accepted, OOD domain shift successfully intercepted!")
-        sys.exit(0)
-    else:
-        print("\n🚨 QUALITY GATE FAILED: Drift detector failed validation criteria.")
-        sys.exit(1)
+    main()

@@ -29,7 +29,7 @@ class SemanticFeatureExtractor:
                 
                 with torch.no_grad():
                     outputs = self.model(**inputs)
-                    # Use the pooled representation (CLS token output) -> shape: (512,)
+                    # Pooled class-token output of the vision encoder -> shape: (768,)
                     image_embeds = outputs.pooler_output.cpu().numpy().squeeze()
                     embeddings.append(image_embeds)
             except Exception as e:

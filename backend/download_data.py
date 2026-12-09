@@ -19,48 +19,65 @@ os.makedirs(ANNOTATIONS_DIR, exist_ok=True)
 COCO_ANN_URL = "http://images.cocodataset.org/annotations/annotations_trainval2017.zip"
 COCO_ANN_ZIP = os.path.join(DATA_DIR, "annotations_trainval2017.zip")
 FILTERED_ANN_PATH = os.path.join(ANNOTATIONS_DIR, "captions_val100.json")
+# Object labels of the same images, needed by the CHAIR check of gate version 2 (Stage 2)
+INSTANCES_PATH = os.path.join(ANNOTATIONS_DIR, "instances_val100.json")
 
 def download_coco_slice(sample_count=100):
     print(f"--- 1. Ingesting COCO 2017 Validation Slice (N={sample_count}) ---")
-    
-    if not os.path.exists(FILTERED_ANN_PATH):
+
+    need_captions = not os.path.exists(FILTERED_ANN_PATH)
+    need_instances = not os.path.exists(INSTANCES_PATH)
+
+    if need_captions or need_instances:
         if not os.path.exists(COCO_ANN_ZIP):
             print("Downloading COCO annotations archive (~241 MB)...")
             urllib.request.urlretrieve(COCO_ANN_URL, COCO_ANN_ZIP)
             print("Downloaded.")
 
-        print("Extracting captions_val2017.json...")
         with zipfile.ZipFile(COCO_ANN_ZIP, 'r') as zip_ref:
-            zip_ref.extract("annotations/captions_val2017.json", DATA_DIR)
+            if need_captions:
+                print("Reading captions_val2017.json...")
+                with zip_ref.open("annotations/captions_val2017.json") as f:
+                    full_data = json.load(f)
 
-        full_ann_path = os.path.join(DATA_DIR, "annotations", "captions_val2017.json")
-        with open(full_ann_path, 'r', encoding='utf-8') as f:
-            full_data = json.load(f)
+                # Select the first sample_count unique images
+                selected_images = full_data["images"][:sample_count]
+                selected_image_ids = {img["id"] for img in selected_images}
+                selected_annotations = [
+                    ann for ann in full_data["annotations"] if ann["image_id"] in selected_image_ids
+                ]
+                filtered_manifest = {
+                    "images": selected_images,
+                    "annotations": selected_annotations
+                }
+                with open(FILTERED_ANN_PATH, 'w', encoding='utf-8') as f:
+                    json.dump(filtered_manifest, f, indent=2)
+                del full_data
+                print(f"Created filtered annotation catalog at {FILTERED_ANN_PATH}")
 
-        # Select the first sample_count unique images
-        selected_images = full_data["images"][:sample_count]
-        selected_image_ids = {img["id"] for img in selected_images}
-        selected_annotations = [
-            ann for ann in full_data["annotations"] if ann["image_id"] in selected_image_ids
-        ]
+            if need_instances:
+                with open(FILTERED_ANN_PATH, 'r', encoding='utf-8') as f:
+                    wanted = {img["id"] for img in json.load(f)["images"]}
+                print("Reading instances_val2017.json (object labels)...")
+                with zip_ref.open("annotations/instances_val2017.json") as f:
+                    inst = json.load(f)
+                cats = {c["id"]: c["name"] for c in inst["categories"]}
+                objects = {}
+                for a in inst["annotations"]:
+                    if a["image_id"] in wanted:
+                        objects.setdefault(str(a["image_id"]), set()).add(cats[a["category_id"]])
+                objects = {k: sorted(v) for k, v in objects.items()}
+                with open(INSTANCES_PATH, 'w', encoding='utf-8') as f:
+                    json.dump(objects, f, indent=1)
+                del inst
+                print(f"Created object label file at {INSTANCES_PATH}")
 
-        filtered_manifest = {
-            "images": selected_images,
-            "annotations": selected_annotations
-        }
-
-        with open(FILTERED_ANN_PATH, 'w', encoding='utf-8') as f:
-            json.dump(filtered_manifest, f, indent=2)
-
-        # Clean up temporary large files to preserve disk space
+        # Clean up the large archive to preserve disk space
         if os.path.exists(COCO_ANN_ZIP):
             os.remove(COCO_ANN_ZIP)
-        if os.path.exists(full_ann_path):
-            os.remove(full_ann_path)
-        print(f"Created filtered annotation catalog at {FILTERED_ANN_PATH}")
-    else:
-        with open(FILTERED_ANN_PATH, 'r', encoding='utf-8') as f:
-            filtered_manifest = json.load(f)
+
+    with open(FILTERED_ANN_PATH, 'r', encoding='utf-8') as f:
+        filtered_manifest = json.load(f)
 
     # Download the 100 individual images directly from COCO AWS bucket
     print(f"Verifying/downloading {sample_count} individual COCO images...")

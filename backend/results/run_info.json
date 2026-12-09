@@ -1,0 +1,62 @@
+{
+  "finished": "2026-12-01 15:04:10",
+  "total_seconds": 834.2,
+  "quick": false,
+  "dry_run": false,
+  "permutations": 100,
+  "alpha": 0.05,
+  "n_ref": 50,
+  "n_test": 50,
+  "repeats": {
+    "E1": 30,
+    "E2": 10,
+    "E3": 20
+  },
+  "blip_images": 50,
+  "corruptions": {
+    "blur": [
+      1.5,
+      3.0,
+      6.0
+    ],
+    "noise": [
+      0.04,
+      0.08,
+      0.16
+    ],
+    "dark": [
+      0.7,
+      0.45,
+      0.2
+    ],
+    "jpeg": [
+      30,
+      12,
+      5
+    ]
+  },
+  "mix_fractions": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "clip_feature_size": 768,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "torch": "2.14.0+cpu",
+  "transformers": "4.57.6",
+  "alibi_detect": "0.13.0",
+  "cpu_threads": 6,
+  "timings": {
+    "embedding_total_seconds": 8.3,
+    "E1_seconds": 35.0,
+    "E2_seconds": 62.8,
+    "E3_seconds": 71.3,
+    "E4_seconds": 652.3
+  }
+}
