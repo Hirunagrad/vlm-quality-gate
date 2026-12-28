@@ -137,7 +137,8 @@ st.markdown(f"""
 .vqg-table td.vqg-worse {{color:{BAD_TEXT}; font-weight:600;}}
 .vqg-table th, .vqg-table td {{border-left:none !important; border-right:none !important; border-top:none !important;}}
 div[data-testid="stMetric"] {{border:1px solid rgba(11,11,11,0.10); border-radius:14px; padding:12px 16px; background:#fff;}}
-div[data-testid="stMetricLabel"] p {{font-size:0.86rem; color:{INK2};}}
+div[data-testid="stMetricLabel"] p {{font-size:0.86rem; color:{INK2}; white-space:normal !important; overflow:visible !important; text-overflow:clip !important;}}
+[data-testid="stMetricLabel"] .stMarkdownEllipsis, [data-testid="stMetricLabel"] p {{white-space:normal !important; overflow:visible !important; text-overflow:clip !important;}}
 div[data-testid="stMetricValue"] {{font-size:1.85rem; font-weight:700; color:{INK};}}
 button[data-baseweb="tab"] p {{font-size:0.98rem; font-weight:600;}}
 </style>
