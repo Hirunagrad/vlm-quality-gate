@@ -78,9 +78,10 @@ c1.metric("Runs stored", len(df))
 c2.metric("Passed", int((df["deployment_status"] == "PASSED").sum()))
 c3.metric("Blocked at Stage 1", int((df["deployment_status"] == "BLOCKED_DRIFT").sum()))
 c4.metric("Blocked at Stage 2", int((df["deployment_status"] == "BLOCKED_CAPTIONS").sum()))
-SHORT = {"PASSED": "Passed", "BLOCKED_DRIFT": "Blocked at Stage 1", "BLOCKED_CAPTIONS": "Blocked at Stage 2",
-         "DETECTOR_FAILED": "Error"}
-c5.metric(f"Latest run {last['run']}", SHORT.get(last["deployment_status"], str(last["deployment_status"])))
+STAGE = {"BLOCKED_DRIFT": " (Stage 1)", "BLOCKED_CAPTIONS": " (Stage 2)"}
+SHORT = {"PASSED": "Passed", "BLOCKED_DRIFT": "Blocked", "BLOCKED_CAPTIONS": "Blocked", "DETECTOR_FAILED": "Error"}
+c5.metric(f"Latest run {last['run']}{STAGE.get(last['deployment_status'], '')}",
+          SHORT.get(last["deployment_status"], str(last["deployment_status"])))
 
 order = list(view["run"])
 present = [d for d in DECISIONS if d in set(view["deployment_status"])] or DECISIONS
@@ -97,7 +98,7 @@ x = alt.X("run:N", sort=order, title="Gate run", axis=alt.Axis(labelAngle=0))
 
 def chart(field, title, limit, limit_text, fmt, y_max):
     base = alt.Chart(view).encode(x=x)
-    pts = base.mark_point(size=150, filled=True, stroke="white", strokeWidth=1.5, opacity=1).encode(
+    pts = base.mark_point(size=190, filled=True, stroke="white", strokeWidth=1.5, opacity=1).encode(
         y=alt.Y(f"{field}:Q", title=title, scale=alt.Scale(domain=[0, y_max]), axis=alt.Axis(format=fmt)),
         color=colour, shape=shape, tooltip=tip)
     rule = alt.Chart(pd.DataFrame({"y": [limit]})).mark_rule(strokeDash=[6, 4], color="#57606a").encode(y="y:Q")
