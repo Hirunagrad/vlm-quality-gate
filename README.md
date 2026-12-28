@@ -42,8 +42,22 @@ workflow falls back to a temporary PostgreSQL container that GitHub deletes when
 
 ## Developer dashboard
 
-`dashboard/app.py` shows the history of all runs from the metric store: the decision of each run,
-the Stage 1 p-value against alpha = 0.05 and the Stage 2 CHAIR-s against the 20 % limit.
+`dashboard/app.py` reads the metric store and helps developers decide what to do:
+
+| Part | What it shows |
+|---|---|
+| Release status | can the current version be released, and which run was released last (normal runs only) |
+| Gate health | did the gate catch the two simulated faults (`new_xray_batch`, `broken_preprocessing`) the last time they ran |
+| What to do now | the decision of the latest run and numbered next steps (for a blocked run: what to check, with a link to the code changes since the last passed run) |
+| Watch list | releases blocked several times in a row, CHAIR-s rising, values close to a limit, missed faults |
+| Overview | one chip per run, the Stage 1 p-value against alpha = 0.05 and the Stage 2 CHAIR-s against the 20 % limit |
+| Run details | all measures of one run, with the change against the last passed run |
+| Compare runs | two runs side by side, with "better" or "worse" for each measure |
+| Limits explorer | which runs would get another decision with other limits (changes nothing in the gate) |
+| All runs | the full table, with links to the commits and a CSV download |
+
+Filters (period, run type, decision, number of runs) apply to the parts under "Run history".
+The rules behind the advice are in `dashboard/insights.py` and are checked by `python dashboard/test_insights.py`.
 
 ```
 pip install -r dashboard/requirements.txt
