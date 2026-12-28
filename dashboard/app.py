@@ -87,9 +87,11 @@ order = list(view["run"])
 present = [d for d in DECISIONS if d in set(view["deployment_status"])] or DECISIONS
 colour = alt.Color("decision:N", title="Decision",
                    scale=alt.Scale(domain=[LABELS[d] for d in present], range=[COLOURS[DECISIONS.index(d)] for d in present]),
-                   legend=alt.Legend(orient="bottom", labelLimit=0, titleColor="#24292f", labelColor="#24292f"))
-shape = alt.Shape("decision:N", scale=alt.Scale(domain=[LABELS[d] for d in present],
-                                               range=[SHAPES[DECISIONS.index(d)] for d in present]), legend=None)
+                   legend=alt.Legend(orient="bottom", direction="horizontal", columns=2, labelLimit=0, symbolSize=150,
+                                     labelFontSize=13, titleFontSize=13, titleColor="#24292f", labelColor="#24292f"))
+# Shape and colour share one legend, so the legend shows the same marker as the chart.
+shape = alt.Shape("decision:N", title="Decision", scale=alt.Scale(domain=[LABELS[d] for d in present],
+                                                                  range=[SHAPES[DECISIONS.index(d)] for d in present]))
 tip = ["run", "scenario", "decision", alt.Tooltip("mmd_p_value", format=".4f", title="MMD p-value"),
        alt.Tooltip("chair_s", format=".0%", title="CHAIR-s"), alt.Tooltip("created_at", title="time (UTC)"),
        "commit_sha"]
@@ -104,7 +106,7 @@ def chart(field, title, limit, limit_text, fmt, y_max):
     rule = alt.Chart(pd.DataFrame({"y": [limit]})).mark_rule(strokeDash=[6, 4], color="#57606a").encode(y="y:Q")
     text = alt.Chart(pd.DataFrame({"y": [limit], "t": [limit_text]})).mark_text(
         align="left", dx=4, dy=-8, color="#57606a", fontSize=12).encode(y="y:Q", text="t:N", x=alt.value(0))
-    return (pts + rule + text).properties(height=300).configure_axis(
+    return (pts + rule + text).properties(height=320).configure_axis(
         gridColor="#eaeef2", labelColor="#57606a", titleColor="#24292f").configure_view(stroke=None)
 
 
@@ -127,9 +129,13 @@ st.subheader("All runs")
 view = view.assign(mmd_p_value=[("< 0.01" if v == 0 else f"{v:.2f}") if pd.notna(v) else "" for v in view["mmd_p_value"]],
                    chair_s=[f"{v:.0%}" if pd.notna(v) else "" for v in view["chair_s"]],
                    similarity_score=[f"{v:.4f}" if pd.notna(v) else "" for v in view["similarity_score"]])
-table = view.sort_values("id", ascending=False)[
-    ["run", "created_at", "commit_sha", "scenario", "deployment_status", "mmd_p_value", "chair_s",
-     "similarity_score", "model_version"]]
+columns = ["run", "created_at", "commit_sha", "scenario", "deployment_status", "mmd_p_value", "chair_s",
+           "similarity_score", "model_version"]
+versions = view["model_version"].dropna().unique()
+if len(versions) == 1:  # one model version: name it once instead of in every row
+    st.caption(f"Model version in all runs: {versions[0]}")
+    columns.remove("model_version")
+table = view.sort_values("id", ascending=False)[columns]
 st.dataframe(table.rename(columns={
     "created_at": "time (UTC)", "commit_sha": "commit", "deployment_status": "decision",
     "mmd_p_value": "MMD p-value", "chair_s": "CHAIR-s", "similarity_score": "ROUGE-L",
