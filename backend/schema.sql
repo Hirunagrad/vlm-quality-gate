@@ -1,8 +1,7 @@
 -- Metric store of the VLM quality gate (gate version 2).
 -- One row per gate run, written after the decision, so blocked runs are recorded too.
-DROP TABLE IF EXISTS evaluations;
-
-CREATE TABLE evaluations (
+-- The table is never dropped: on the permanent database it keeps the history of all runs.
+CREATE TABLE IF NOT EXISTS evaluations (
     id SERIAL PRIMARY KEY,
     model_version VARCHAR(255) NOT NULL,
     scenario VARCHAR(50),               -- normal, new_xray_batch or broken_preprocessing
@@ -14,3 +13,6 @@ CREATE TABLE evaluations (
     deployment_status VARCHAR(50),      -- PASSED, BLOCKED_DRIFT, BLOCKED_CAPTIONS or DETECTOR_FAILED
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+-- Added for traceability: which CI run and which commit produced the row.
+ALTER TABLE evaluations ADD COLUMN IF NOT EXISTS run_number INTEGER;
+ALTER TABLE evaluations ADD COLUMN IF NOT EXISTS commit_sha VARCHAR(40);

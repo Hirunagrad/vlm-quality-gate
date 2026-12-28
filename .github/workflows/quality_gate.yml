@@ -15,24 +15,36 @@ on:
         type: choice
         default: normal
         options:
-          - normal                # clean golden set, detector self-test: should pass
-          - new_xray_batch        # new images are chest X-rays: Stage 1 should block
-          - broken_preprocessing  # faulty code blurs images before BLIP: Stage 2 should block
+          - normal                # clean golden set, detector self-test: decision PASSED
+          - new_xray_batch        # new images are chest X-rays: Stage 1 decides BLOCKED_DRIFT
+          - broken_preprocessing  # faulty code blurs images before BLIP: Stage 2 decides BLOCKED_CAPTIONS
 
 env:
   GATE_SCENARIO: ${{ inputs.scenario || 'normal' }}
 
+# The colour of a run shows the health of the pipeline, not the gate decision.
+# Every step ends successfully when it worked, also when the gate blocks a release;
+# the decision is a job output, and the release job runs only when the decision is PASSED.
+# A red run therefore always means a real error.
 jobs:
   quality-evaluation:
+    name: Quality gate (Stage 1, Stage 2, Stage 3)
     runs-on: ubuntu-latest
+    outputs:
+      decision: ${{ steps.gate.outputs.decision }}
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}   # permanent metric store (PostgreSQL), kept between runs
+      GATE_REQUIRE_DB: "1"                         # a failed database write is a real error
+      DB_PASSWORD: postgres                        # only for the temporary fallback container below
 
-    # 1. Spin up ephemeral Cloud Memory
+    # Fallback metric store: used only when the secret DATABASE_URL is not set (for example in a fork).
+    # GitHub deletes this container, with its data, when the job ends.
     services:
       postgres:
         image: postgres:15
         env:
           POSTGRES_USER: root
-          POSTGRES_PASSWORD: 1234
+          POSTGRES_PASSWORD: postgres
           POSTGRES_DB: vlm_metrics
         ports:
           - 5433:5432
@@ -43,45 +55,58 @@ jobs:
           --health-retries 5
 
     steps:
-      - name: Checkout Code
+      - name: Checkout code
         uses: actions/checkout@v4
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
 
-      - name: Initialize Database Schema
+      - name: Install dependencies
+        working-directory: backend
         run: |
-          sudo apt-get install -y postgresql-client
-          PGPASSWORD=1234 psql -h localhost -p 5433 -U root -d vlm_metrics -f backend/schema.sql
-
-      - name: Install MLOps Dependencies
-        run: |
-          cd backend
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Ingest Curated Benchmark Data
+      - name: Prepare the metric store
+        working-directory: backend
+        run: python init_db.py
+
+      - name: Download benchmark data
+        working-directory: backend
+        run: python download_data.py
+
+      - name: "Stage 1: data check"
+        id: stage1
+        working-directory: backend
+        run: python drift_detector.py
+
+      - name: "Stage 2: model check"
+        id: stage2
+        if: steps.stage1.outputs.decision == 'CONTINUE'
+        working-directory: backend
+        run: python eval_engine.py
+
+      - name: Gate decision
+        id: gate
         run: |
-          cd backend
-          python download_data.py
-
-      - name: Execute Quality Gate (Bouncer -> Brain)
-        run: |
-          cd backend
-          echo "Scenario: $GATE_SCENARIO"
-
-          echo "--- 1. Running Drift Detector (data check) ---"
-          python drift_detector.py
-
-          echo "--- 2. Running Evaluation Engine (model check) ---"
-          python eval_engine.py
+          DECISION="${{ steps.stage2.outputs.decision || steps.stage1.outputs.decision }}"
+          case "$DECISION" in
+            PASSED|BLOCKED_DRIFT|BLOCKED_CAPTIONS) ;;
+            *) echo "No valid gate decision ('$DECISION'): this is an error."; exit 1 ;;
+          esac
+          echo "decision=$DECISION" >> "$GITHUB_OUTPUT"
+          if [ "$DECISION" = "PASSED" ]; then NEXT="the release job runs"; else NEXT="the release job is skipped"; fi
+          echo "## Gate decision: $DECISION ($NEXT)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Gate decision: $DECISION ($NEXT)"
 
       - name: Show stored results
         if: always()
-        run: |
-          PGPASSWORD=1234 psql -h localhost -p 5433 -U root -d vlm_metrics -c "SELECT * FROM evaluations;"
+        working-directory: backend
+        run: python show_results.py
 
       - name: Upload gate output
         if: always()
@@ -90,3 +115,15 @@ jobs:
           name: gate-output-${{ env.GATE_SCENARIO }}
           path: backend/gate_output/
           if-no-files-found: ignore
+
+  release:
+    name: Release model
+    needs: quality-evaluation
+    if: needs.quality-evaluation.outputs.decision == 'PASSED'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Release the approved model version
+        run: |
+          echo "Gate decision PASSED: this model version may be released."
+          echo "## Release: approved by the quality gate" >> "$GITHUB_STEP_SUMMARY"
+          # The deployment of the model (for example to a model registry or a server) would run here.

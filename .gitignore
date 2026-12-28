@@ -91,3 +91,6 @@ backend/data/*.zip
 
 # Output of the quality gate (captions, drift result)
 backend/gate_output/
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
