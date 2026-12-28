@@ -7,6 +7,9 @@ computed on the same captions:
   - CHAIR-i and CHAIR-s (chair.py). This decides: the release is blocked when CHAIR-s > 0.20, that is,
     when more than one caption in five names an object that is not in the photo.
 
+The decision (PASSED or BLOCKED_CAPTIONS) is reported as a step output; the release job runs only
+after PASSED. The script ends with exit code 0 in both cases: exit code 1 means a real error.
+
 GATE_SCENARIO = broken_preprocessing simulates a faulty new code version that blurs every image
 (Gaussian blur, radius 6 px) before it reaches the model.
 """
@@ -20,6 +23,7 @@ from PIL import Image, ImageFilter
 
 from chair import chair_scores, ground_truth_objects, load_instances
 from db_connector import log_run
+from gate_report import report
 
 HERE = os.path.dirname(__file__)
 DATA_DIR = os.path.join(HERE, "data")
@@ -141,12 +145,19 @@ def main():
     log_run(MODEL_VERSION, scenario, status, mmd_p_value=read_drift_p_value(), similarity_score=sim,
             word_overlap_error=h, chair_i=chair_i, chair_s=chair_s)
 
+    metrics = {"ROUGE-L (recorded only)": f"{sim:.4f}", "word-overlap error H": f"{h:.4f}",
+               "CHAIR-i": f"{chair_i:.4f}", "CHAIR-s": f"{chair_s:.4f} ({n_bad} of {len(files)} captions)",
+               "limit": f"CHAIR-s > {CHAIR_S_LIMIT:.2f} blocks"}
     if v2_blocks:
         print(f"\n❌ RELEASE BLOCKED: {chair_s:.0%} of captions name objects that are not in the photo "
               f"(limit {CHAIR_S_LIMIT:.0%}).")
-        sys.exit(1)
+        report("stage2", "BLOCKED_CAPTIONS", f"{chair_s:.0%} of the golden-set captions name an object that is "
+               f"not in the photo (limit {CHAIR_S_LIMIT:.0%}). The release is skipped.", metrics)
+        sys.exit(0)
     print(f"\n✅ QUALITY GATE PASSED: {chair_s:.0%} of captions contain an invented object "
           f"(limit {CHAIR_S_LIMIT:.0%}).")
+    report("stage2", "PASSED", f"{chair_s:.0%} of the golden-set captions contain an invented object "
+           f"(limit {CHAIR_S_LIMIT:.0%}). The release job runs.", metrics)
     sys.exit(0)
 
 

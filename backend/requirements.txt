@@ -1,11 +1,13 @@
-torch
-transformers
-alibi-detect
-psycopg2-binary
-pillow
-medmnist
-evaluate
-rouge-score
+# Versions fixed to those of the CI run of 9 December 2026, so every run installs the same libraries.
+torch==2.15.0
+transformers==4.57.6
+alibi-detect==0.13.0
+psycopg2-binary==2.9.13
+pillow==10.4.0
+medmnist==3.0.2
+evaluate==0.4.6
+rouge-score==0.1.2
+numpy==1.26.4
 huggingface-hub==0.36.2
 dill==0.3.8
 pyarrow==15.0.2
